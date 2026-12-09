@@ -116,11 +116,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.lucast.tech/inpi</loc>
-    <lastmod>2026-09-24</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://www.lucast.tech/escolar</loc>
     <lastmod>2026-09-24</lastmod>
     <priority>0.6</priority>
@@ -144,5 +139,15 @@
     <loc>https://www.lucast.tech/faq</loc>
     <lastmod>2026-09-24</lastmod>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.lucast.tech/links</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.lucast.tech/lucas</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.5</priority>
   </url>
 </urlset>

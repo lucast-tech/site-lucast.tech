@@ -54,8 +54,7 @@
     "addressCountry": "BR"
   },
   "sameAs": [
-    "https://instagram.com/lucast.tech",
-    "https://www.tiktok.com/@lucast.tech"
+    "https://instagram.com/lucast.tech"
   ],
   "description": "Aplicativos Android, sites e soluções digitais desenvolvidos com foco em acessibilidade, inclusão e experiência real do usuário."
 }
@@ -550,6 +549,8 @@ body.hc #cookieBanner .ck-text p a{color:#ffff00;}
 .legal-wrap ul{margin:8px 0 14px 20px;display:flex;flex-direction:column;gap:6px;}
 .legal-wrap ul li{font-size:.92rem;color:var(--t2);line-height:1.7;}
 .legal-wrap a{color:var(--ac);}
+.legal-wrap a.bp{color:#fff;}
+body.hc .legal-wrap a.bp{color:#000;}
 .legal-divider{height:1px;background:var(--br);margin:28px 0;}
 .legal-chip{display:inline-flex;align-items:center;gap:6px;font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ac);background:rgba(0,113,227,.08);border:1px solid rgba(0,113,227,.18);border-radius:50px;padding:4px 12px;margin-bottom:16px;}
 
@@ -1317,7 +1318,6 @@ a:focus-visible,
 
       <a href="/erro" class="mais-btn" onclick="show('erro');closeMais();return false;" data-pt="Relatar erro" data-en="Report Bug">Relatar erro</a>
       <a href="/faca" class="mais-btn" onclick="show('faca');closeMais();return false;" style="border-color:#34c759;color:#155e2a;" data-pt="Faça Parte" data-en="Join Us">Faça Parte</a>
-      <a href="/inpi" class="mais-btn" onclick="show('inpi');closeMais();return false;" style="border-color:var(--ac);color:var(--ac);" data-pt="Registro INPI" data-en="INPI Trademark">Registro INPI</a>
 
 
       <a href="/faq" class="mais-btn" onclick="show('faq');closeMais();return false;" data-pt="Perguntas Frequentes" data-en="FAQ">Perguntas Frequentes</a>
@@ -1364,7 +1364,6 @@ a:focus-visible,
     <a href="/baixavisao" class="drawer-item" onclick="show('baixavisao');closeDrawer();return false;" data-pt="Experimente Baixa Visão" data-en="Experience Low Vision">Experimente Baixa Visão</a>
     <a href="/erro" class="drawer-item" onclick="show('erro');closeDrawer();return false;" data-pt="Relatar erro" data-en="Report Bug">Relatar erro</a>
     <a href="/faq" class="drawer-item" onclick="show('faq');closeDrawer();return false;" data-pt="Perguntas Frequentes" data-en="FAQ">Perguntas Frequentes</a>
-    <a href="/inpi" class="drawer-item" onclick="show('inpi');closeDrawer();return false;" data-pt="Registro INPI" data-en="INPI Trademark">Registro INPI</a>
 
     <div class="drawer-section" data-pt="Ferramentas" data-en="Tools">Ferramentas</div>
     <a href="/sobreosite" class="drawer-item" onclick="show('sobreosite');closeDrawer();return false;" data-pt="Sobre o Site" data-en="About This Site">Sobre o Site</a>
@@ -1433,7 +1432,8 @@ a:focus-visible,
     <h2 class="t r"><em data-pt="Calculadora DV" data-en="Calculadora DV">Calculadora DV</em></h2>
     <div class="card r" style="display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:start;max-width:800px;">
       <div class="cico" style="background:linear-gradient(135deg,#dc2626,#f97316);width:72px;height:72px;border-radius:16px;">
-        <img src="https://i.ibb.co/Hf4NtthD/Screenshot-2025-02-09-22-01-25-564-com-android-vending-edit.jpg" alt="Calculadora DV" style="width:72px;height:72px;object-fit:cover;" onerror="this.outerHTML='<span style=color:#fff;font-size:1.5rem>DV</span>'"/>
+        <!-- FIX: logo antes vinha do i.ibb.co (ImgBB), que respondia de forma instável (timeout intermitente) e o ícone sumia. Agora é servido pelo próprio site em /img/. -->
+        <img src="/img/calculadora-dv.jpg" alt="Calculadora DV" style="width:72px;height:72px;object-fit:cover;" onerror="this.outerHTML='<span style=color:#fff;font-size:1.5rem>DV</span>'"/>
       </div>
       <div>
         <h3 style="font-size:1.4rem;" data-pt="Calculadora DV" data-en="Calculadora DV">Calculadora DV</h3>
@@ -1449,7 +1449,8 @@ a:focus-visible,
     <div class="g3" style="margin-top:20px;">
       <div class="card r">
         <div class="cico" style="background:linear-gradient(135deg,#1d4ed8,#0ea5e9);">
-          <img src="https://i.ibb.co/HD4YLy2S/file-00000000f4ac71f5b78651c0a852a3cf.png" alt="GeraQR" style="width:52px;height:52px;object-fit:cover;" onerror="this.outerHTML='<span style=color:#fff;font-size:1.4rem>QR</span>'"/>
+          <!-- FIX: logo antes vinha do i.ibb.co (ImgBB), instável; agora é servido pelo próprio site em /img/. -->
+          <img src="/img/geraqr.png" alt="GeraQR" style="width:52px;height:52px;object-fit:cover;" onerror="this.outerHTML='<span style=color:#fff;font-size:1.4rem>QR</span>'"/>
         </div>
         <h3 data-pt="GeraQR" data-en="GeraQR">GeraQR</h3>
         <p class="cp" data-pt="Gerador de QR Codes simples e rápido. Sem anúncios, experiência direta." data-en="Simple and fast QR Code generator. No ads, direct experience.">Gerador de QR Codes simples e rápido. Sem anúncios, experiência direta.</p>
@@ -1458,7 +1459,8 @@ a:focus-visible,
       </div>
       <div class="card r" style="transition-delay:.1s">
         <div class="cico" style="background:linear-gradient(135deg,#7c3aed,#a855f7);">
-          <img src="https://i.ibb.co/d0YQ1WK6/unnamed.jpg" alt="Jogo da Veia" onerror="this.outerHTML='<span style=color:#fff;font-size:1.5rem>JV</span>'"/>
+          <!-- FIX: logo antes vinha do i.ibb.co (ImgBB), que respondia de forma instável (timeout intermitente) e o ícone sumia. Agora é servido pelo próprio site em /img/. -->
+          <img src="/img/jogo-da-veia.jpg" alt="Jogo da Veia" onerror="this.outerHTML='<span style=color:#fff;font-size:1.5rem>JV</span>'"/>
         </div>
         <h3 data-pt="Jogo da Veia" data-en="Jogo da Veia">Jogo da Veia</h3>
         <p class="cp" data-pt="Releitura moderna do jogo da velha. 1×1 local e contra o bot." data-en="Modern take on classic tic-tac-toe. 1×1 local and vs bot.">Releitura moderna do jogo da velha. 1×1 local e contra o bot.</p>
@@ -1546,7 +1548,7 @@ a:focus-visible,
         <p class="bp2" style="font-size:1.05rem;font-weight:500;color:var(--t1);" data-pt="A Lucas Torres Tecnologia nasceu de uma crença simples: tecnologia que não inclui a todos não está cumprindo seu papel." data-en="<strong>Lucas Torres Technology</strong> was born from a simple belief: technology that doesn't include everyone is not fulfilling its purpose.">A <strong>Lucas Torres Tecnologia</strong> nasceu de uma crença simples: tecnologia que não inclui a todos não está cumprindo seu papel.</p>
         <p class="bp2" data-pt="Fundada em 2024 por Lucas Torres Costa, a empresa é uma iniciativa jovem e independente voltada ao desenvolvimento de aplicativos e soluções digitais com foco em acessibilidade, clareza e funcionalidade real." data-en="Founded in 2024 by Lucas Torres Costa, the company is a young and independent initiative focused on developing apps and digital solutions, with a strong focus on <strong>accessibility, clarity and real functionality</strong>.">Fundada em 2024 por Lucas Torres Costa, a empresa é uma iniciativa jovem e independente voltada ao desenvolvimento de aplicativos e soluções digitais com foco em <strong>acessibilidade, clareza e funcionalidade real</strong>.</p>
         <p class="bp2" data-pt="Cada projeto é desenvolvido com atenção real à experiência do usuário, priorizando pessoas que muitas vezes são ignoradas pelo mercado." data-en="Each project is built with genuine attention to user experience, prioritizing people often overlooked by the industry.">Cada projeto é desenvolvido com atenção real à experiência do usuário, priorizando pessoas que muitas vezes são ignoradas pelo mercado.</p>
-        <p class="bp2" data-pt="A marca encontra-se em processo de registro no INPI e opera de forma remota a partir de Vitória, Espírito Santo." data-en="The brand is in the process of registration at <strong>INPI</strong> and operates remotely from <strong>Vitória, Espírito Santo</strong>.">A marca encontra-se em processo de registro no <strong>INPI</strong> e opera de forma remota a partir de <strong>Vitória, Espírito Santo</strong>.</p>
+        <p class="bp2" data-pt="A empresa opera de forma remota a partir de Vitória, Espírito Santo." data-en="The company operates remotely from <strong>Vitória, Espírito Santo</strong>.">A empresa opera de forma remota a partir de <strong>Vitória, Espírito Santo</strong>.</p>
         <div class="sbar r" id="sbarSobreNos" style="grid-template-columns:repeat(3,1fr);">
           <div class="sb"><div class="sbn">+3</div><div class="sbl" data-pt="Anos" data-en="Years">Anos</div></div>
           <div class="sb"><div class="sbn">3</div><div class="sbl" data-pt="Aplicativos" data-en="Apps">Aplicativos</div></div>
@@ -1557,7 +1559,7 @@ a:focus-visible,
       </div>
       <div class="r" style="transition-delay:.1s">
         <div class="card"><h3 class="h3sm" data-pt="Nossa missão" data-en="Our Mission">Nossa missão</h3><p class="cp" style="margin-bottom:0;" data-pt="Fazer tecnologia que não exclui. Cada projeto nasce de uma limitação real — a Calculadora DV nasceu porque Lucas, com baixa visão, não encontrava uma calculadora que funcionasse para ele. Esse é o método: resolver o que incomoda, não o que soa bem em apresentação. Os projetos são gratuitos porque precisam ser acessíveis a todos — e o trabalho é sustentado pelo desenvolvimento de sites e soluções web sob encomenda." data-en="Make technology that doesn't exclude. Each project comes from a real limitation — Calculadora DV was born because Lucas, with low vision, couldn't find a calculator that worked for him. That's the method: solve what actually bothers people, not what sounds good in a pitch. Projects are free because they need to be accessible to everyone — and the work is sustained by custom website and web solution development.">Fazer tecnologia que não exclui. Cada projeto nasce de uma limitação real — a Calculadora DV nasceu porque Lucas, com baixa visão, não encontrava uma calculadora que funcionasse para ele. Esse é o método: resolver o que incomoda, não o que soa bem em apresentação. Os projetos são gratuitos porque precisam ser acessíveis a todos — e o trabalho é sustentado pelo desenvolvimento de sites e soluções web sob encomenda.</p></div>
-        <div class="card" style="margin-top:14px;"><h3 class="h3sm" data-pt="Onde estamos" data-en="Where We Are">Onde estamos</h3><p class="cp" style="margin-bottom:0;" data-pt="Vitória, ES · Brasil · Fundada em 2024 por Lucas Torres Costa, com 13 anos. Operação 100% remota e independente. Marca em processo de registro no INPI — processo nº 938413562, indeferido em 01/09/2026 e em fase de recurso." data-en="Vitória, ES · Brazil · Founded in 2024 by Lucas Torres Costa at age 13. 100% remote and independent. Brand in the process of registration at INPI — case no. 938413562, rejected on 09/01/2026 and now under appeal.">Vitória, ES · Brasil · Fundada em 2024 por Lucas Torres Costa, com 13 anos. Operação 100% remota e independente. Marca em processo de registro no INPI — processo nº 938413562, indeferido em 01/09/2026 e em fase de recurso.</p></div>
+        <div class="card" style="margin-top:14px;"><h3 class="h3sm" data-pt="Onde estamos" data-en="Where We Are">Onde estamos</h3><p class="cp" style="margin-bottom:0;" data-pt="Vitória, ES · Brasil · Fundada em 2024 por Lucas Torres Costa, com 13 anos. Operação 100% remota e independente." data-en="Vitória, ES · Brazil · Founded in 2024 by Lucas Torres Costa at age 13. 100% remote and independent.">Vitória, ES · Brasil · Fundada em 2024 por Lucas Torres Costa, com 13 anos. Operação 100% remota e independente.</p></div>
         <div class="card" style="margin-top:14px;"><h3 class="h3sm" data-pt="O que existe hoje" data-en="What Exists Today">O que existe hoje</h3><p class="cp" style="margin-bottom:0;" data-pt="Calculadora DV — calculadora Android com alto contraste e números ampliados, para pessoas com baixa visão. já teve mais de 50 usuários mensais, citada em +15 veículos de imprensa. GeraQR — gerador de QR Code direto, sem anúncios, sem cadastro. Jogo da Veia — jogo da velha moderno, local e contra o bot. Todos gratuitos." data-en="Calculadora DV — Android calculator with high contrast and enlarged numbers, for people with low vision. had more than 50 monthly users, covered in +15 press outlets. GeraQR — direct QR Code generator, no ads, no signup. Jogo da Veia — modern tic-tac-toe, local and vs bot. All free.">Calculadora DV — calculadora Android com alto contraste e números ampliados, para pessoas com baixa visão. já teve mais de 50 usuários mensais, citada em +15 veículos de imprensa. GeraQR — gerador de QR Code direto, sem anúncios, sem cadastro. Jogo da Veia — jogo da velha moderno, local e contra o bot. Todos gratuitos.</p></div>
       </div>
     </div>
@@ -1573,7 +1575,7 @@ a:focus-visible,
       <div class="prof r">
         <div class="av"><img src="https://i.ibb.co/gbfLNLST/IMG-20251227-182426.jpg" alt="Lucas Torres Costa" onerror="this.outerHTML='<span class=av-fb>LT</span>'"/></div>
         <div class="pname">Lucas Torres Costa</div>
-        <div class="prole" data-pt="Desenvolvedor · Escritor · Fundador · Inventor · Cineasta" data-en="Developer · Writer · Founder · Inventor · Filmmaker">Desenvolvedor · Escritor · Fundador · Inventor · Cineasta</div>
+        <div class="prole" data-pt="Estudante de Desenvolvimento · Escritor · Fundador · Inventor · Cineasta" data-en="Development Student · Writer · Founder · Inventor · Filmmaker">Estudante de Desenvolvimento · Escritor · Fundador · Inventor · Cineasta</div>
         <div class="ptags">
           <span class="tag">Android</span><span class="tag" data-pt="Acessibilidade" data-en="Accessibility">Acessibilidade</span>
           <span class="tag k">LGPD</span><span class="tag k" data-pt="Segurança" data-en="Security">Segurança</span>
@@ -1586,7 +1588,7 @@ a:focus-visible,
         <a href="https://instagram.com/lucast.tech" target="_blank" class="btn bo" style="width:100%;text-align:center;font-size:.8rem;margin-top:12px;display:block;border-radius:10px;" rel="noopener noreferrer">@lucast.tech</a>
       </div>
       <div class="r" style="transition-delay:.1s">
-        <p class="bp2" data-pt="Lucas Torres Costa é um jovem desenvolvedor brasileiro com atuação focada em tecnologia acessível e projetos digitais funcionais. Aos 10 anos, lançou seu primeiro site e, em 2024, publicou o livro 'Seu Primeiro Site', disponível em físico, e-book e Braille na Amazon." data-en="Lucas Torres Costa is a <strong>young Brazilian developer</strong> focused on accessible technology and functional digital projects. At age 10, he launched his first website and in 2024 published the book <strong>&quot;Seu Primeiro Site&quot;</strong>, available in physical, e-book and Braille on Amazon.">Lucas Torres Costa é um <strong>jovem desenvolvedor brasileiro</strong> com atuação focada em tecnologia acessível e projetos digitais funcionais. Aos 10 anos, lançou seu primeiro site e, em 2024, publicou o livro <strong>"Seu Primeiro Site"</strong>, disponível em físico, e-book e Braille na Amazon.</p>
+        <p class="bp2" data-pt="Lucas Torres Costa é um estudante brasileiro de Desenvolvimento de Software com atuação focada em tecnologia acessível e projetos digitais funcionais. Aos 10 anos, lançou seu primeiro site e, em 2024, publicou o livro 'Seu Primeiro Site', disponível em físico, e-book e Braille na Amazon." data-en="Lucas Torres Costa is a <strong>Brazilian Software Development student</strong> focused on accessible technology and functional digital projects. At age 10, he launched his first website and in 2024 published the book <strong>&quot;Seu Primeiro Site&quot;</strong>, available in physical, e-book and Braille on Amazon.">Lucas Torres Costa é um <strong>estudante brasileiro de Desenvolvimento de Software</strong> com atuação focada em tecnologia acessível e projetos digitais funcionais. Aos 10 anos, lançou seu primeiro site e, em 2024, publicou o livro <strong>"Seu Primeiro Site"</strong>, disponível em físico, e-book e Braille na Amazon.</p>
         <p class="bp2" data-pt="É criador de três aplicativos, com destaque para a Calculadora DV — desenvolvida para pessoas com baixa visão. O projeto teve repercussão nacional, sendo citado em +15 matérias jornalísticas, incluindo A Gazeta, Folha Vitória e o Instituto Benjamin Constant." data-en="He is the creator of three apps, with the highlight being <strong>Calculadora DV</strong> — developed for people with low vision. The project had national repercussion, covered in <strong>+15 news articles</strong>.">É criador de três aplicativos, com destaque para a <strong>Calculadora DV</strong> — desenvolvida para pessoas com baixa visão. O projeto teve repercussão nacional, sendo citado em +15 <strong>matérias jornalísticas</strong>, incluindo A Gazeta, Folha Vitória e o Instituto Benjamin Constant.</p>
         <p class="bp2" data-pt="Lucas convive com baixa visão, síndrome nefrótica e síndrome de Cushing iatrogênica. Essas experiências moldaram sua visão sobre tecnologia e a importância da acessibilidade." data-en="Lucas lives with <strong>low vision, nephrotic syndrome</strong> and <strong>iatrogenic Cushing's syndrome</strong>. These experiences shaped his view of technology and the importance of accessibility.">Lucas convive com <strong>baixa visão, síndrome nefrótica</strong> e <strong>síndrome de Cushing iatrogênica</strong>. Essas experiências moldaram sua visão sobre tecnologia e a importância da acessibilidade.</p>
         <p class="bp2" data-pt="Possui +539 horas de cursos em Informática, UX Design, IA, Segurança da Informação, Redes, LGPD, IoT, Oratória, Engenharia de Prompt e outros. Estuda inglês no CCAA e planeja iniciar espanhol." data-en="Has <strong>+539 hours of courses</strong> in Computer Science, UX Design, AI, Information Security, Networking, LGPD, IoT, Public Speaking, Prompt Engineering and others. Studies English at CCAA and plans to start Spanish.">Possui <strong>+539 horas de cursos</strong> em Informática, UX Design, IA, Segurança da Informação, Redes, LGPD, IoT, Oratória, Engenharia de Prompt e outros. Estuda inglês no CCAA e planeja iniciar espanhol.</p>
@@ -1604,7 +1606,7 @@ a:focus-visible,
             <div style="font-size:.8rem;color:var(--t2);margin-top:2px;" data-pt="dias desenvolvendo" data-en="Days Developing">dias desenvolvendo</div>
           </div>
           <div>
-            <div style="font-size:.82rem;font-weight:600;color:var(--t1);" data-pt="Desenvolvedor desde os 10 anos" data-en="Developer Since Age 10">Desenvolvedor desde os 10 anos</div>
+            <div style="font-size:.82rem;font-weight:600;color:var(--t1);" data-pt="Desenvolvendo desde os 10 anos" data-en="Building Since Age 10">Desenvolvendo desde os 10 anos</div>
             <div style="font-size:.82rem;color:var(--t2);margin-top:3px;" data-pt="Contando desde 24/02/2021 — quando lançou seu primeiro site" data-en="Since 24/02/2021 — when he launched his first website">Contando desde 24/02/2021 — quando lançou seu primeiro site</div>
           </div>
         </div>
@@ -1615,14 +1617,7 @@ a:focus-visible,
           <p style="font-size:.8rem;color:var(--t1);margin:0;line-height:1.5;" data-pt="<strong>Instituto Benjamin Constant</strong> — instituição federal divulgou a Calculadora DV. <a href='https://www.facebook.com/photo?fbid=1067777025449382&set=a.567720775455012' target='_blank' style='color:var(--ac);' rel='noopener noreferrer'>Ver divulgação →</a>" data-en="<strong>Benjamin Constant Institute</strong> — federal institution published Calculadora DV. <a href='https://www.facebook.com/photo?fbid=1067777025449382&set=a.567720775455012' target='_blank' style='color:var(--ac);' rel='noopener noreferrer'>See post →</a>"><strong>Instituto Benjamin Constant</strong> — instituição federal divulgou a Calculadora DV. <a href="https://www.facebook.com/photo?fbid=1067777025449382&set=a.567720775455012" target="_blank" style="color:var(--ac);" rel="noopener noreferrer">Ver divulgação →</a></p>
         </div>
 
-        <!-- APH -->
-        <div style="display:flex;align-items:flex-start;gap:10px;background:rgba(52,199,89,.06);border:1px solid rgba(52,199,89,.22);border-radius:10px;padding:11px 14px;margin-bottom:14px;">
-          <span style="font-size:1.3rem;flex-shrink:0;"></span>
-          <div>
-            <p style="font-size:.8rem;color:var(--t1);margin:0 0 5px;line-height:1.5;"><strong data-pt="American Printing House for the Blind — EUA" data-en="American Printing House for the Blind — USA">American Printing House for the Blind — EUA</strong></p>
-            <p style="font-size:.8rem;color:var(--t2);margin:0;line-height:1.6;" data-pt="A maior organização mundial de tecnologia assistiva para cegos, fundada em 1858, nos Estados Unidos. Lucas entrou em contato com a APH e o Diretor de Desenvolvimento de Produto e a Gestora de Produtos Matemáticos responderam, trocando mensagens diretamente com ele sobre seus projetos de acessibilidade." data-en="The world's largest assistive technology organization for the blind, founded in 1858, in the United States. Lucas reached out to APH and the Director of Product Development and the Mathematics Product Manager responded, exchanging messages directly with him about his accessibility projects.">A maior organização mundial de tecnologia assistiva para cegos, fundada em 1858, nos Estados Unidos. Lucas entrou em contato com a APH e o Diretor de Desenvolvimento de Produto e a Gestora de Produtos Matemáticos responderam, trocando mensagens diretamente com ele sobre seus projetos de acessibilidade.</p>
-          </div>
-        </div>
+        <!-- REMOVIDO: card de organização internacional retirado a pedido. -->
 
         <!-- INOVAHACK -->
         <div style="display:flex;align-items:flex-start;gap:10px;background:rgba(94,92,230,.06);border:1px solid rgba(94,92,230,.22);border-radius:10px;padding:11px 14px;margin-bottom:14px;">
@@ -1643,7 +1638,7 @@ a:focus-visible,
           <p class="cp" style="margin-bottom:0;"><strong>14 anos em 14 minutos</strong> — curta-metragem documental autoral de Lucas Torres Costa. <span data-pt="Uma história real sobre viver do próprio jeito." data-en="A real story about living life your own way.">Uma história real sobre viver do próprio jeito.</span> <a href="/cinema" onclick="show('cinema');return false;" style="display:inline-block;background:none;border:none;color:var(--ac);cursor:pointer;font-size:.84rem;padding:0;font-weight:500;" data-pt="Ver mais →" data-en="See More →">Ver mais →</a></p>
         </div>
 
-        <p class="bp2" data-pt="Em 2024, fundou a Lucas Torres Tecnologia, com marca em processo de registro no INPI. Objetivo: carreira em Engenharia de Software." data-en="In 2024, founded <strong>Lucas Torres Technology</strong>, with brand registration pending at INPI. Goal: a career in <strong>Software Engineering</strong>.">Em 2024, fundou a <strong>Lucas Torres Tecnologia</strong>, com marca em processo de registro no INPI. Objetivo: carreira em <strong>Engenharia de Software</strong>.</p>
+        <p class="bp2" data-pt="Em 2024, fundou a Lucas Torres Tecnologia. Objetivo: carreira em Engenharia de Software." data-en="In 2024, founded <strong>Lucas Torres Technology</strong>. Goal: a career in <strong>Software Engineering</strong>.">Em 2024, fundou a <strong>Lucas Torres Tecnologia</strong>. Objetivo: carreira em <strong>Engenharia de Software</strong>.</p>
 
         <!-- QUOTE KARYNA -->
         <div style="background:rgba(0,113,227,.05);border-left:4px solid var(--ac);border-radius:0 14px 14px 0;padding:18px 22px;margin:20px 0 14px;" class="r">
@@ -1688,7 +1683,8 @@ a:focus-visible,
     <div class="eye r" style="margin-bottom:10px;" data-pt="Destaque" data-en="Featured">Destaque</div>
     <div class="card r" style="display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:start;margin-bottom:28px;">
       <div class="cico" style="background:linear-gradient(135deg,#dc2626,#f97316);width:72px;height:72px;border-radius:16px;">
-        <img src="https://i.ibb.co/Hf4NtthD/Screenshot-2025-02-09-22-01-25-564-com-android-vending-edit.jpg" alt="Calculadora DV" style="width:72px;height:72px;object-fit:cover;" onerror="this.outerHTML='<span style=color:#fff;font-size:1.5rem>DV</span>'"/>
+        <!-- FIX: logo antes vinha do i.ibb.co (ImgBB), que respondia de forma instável (timeout intermitente) e o ícone sumia. Agora é servido pelo próprio site em /img/. -->
+        <img src="/img/calculadora-dv.jpg" alt="Calculadora DV" style="width:72px;height:72px;object-fit:cover;" onerror="this.outerHTML='<span style=color:#fff;font-size:1.5rem>DV</span>'"/>
       </div>
       <div>
         <h3 style="font-size:1.4rem;">Calculadora DV</h3>
@@ -1733,7 +1729,8 @@ a:focus-visible,
     <div class="g3">
       <div class="card r">
         <div class="cico" style="background:linear-gradient(135deg,#1d4ed8,#0ea5e9);">
-          <img src="https://i.ibb.co/HD4YLy2S/file-00000000f4ac71f5b78651c0a852a3cf.png" alt="GeraQR" style="width:52px;height:52px;object-fit:cover;" onerror="this.outerHTML='<span style=color:#fff;font-size:1.4rem>QR</span>'"/>
+          <!-- FIX: logo antes vinha do i.ibb.co (ImgBB), instável; agora é servido pelo próprio site em /img/. -->
+          <img src="/img/geraqr.png" alt="GeraQR" style="width:52px;height:52px;object-fit:cover;" onerror="this.outerHTML='<span style=color:#fff;font-size:1.4rem>QR</span>'"/>
         </div>
         <h3 data-pt="GeraQR" data-en="GeraQR">GeraQR</h3>
         <p class="cp" data-pt="Criação simples e rápida de QR Codes a partir de qualquer texto. Sem anúncios, sem propaganda." data-en="Simple and fast QR Code creation from any text. No ads, no propaganda.">Criação simples e rápida de QR Codes. Sem anúncios, sem propaganda.</p>
@@ -1743,7 +1740,8 @@ a:focus-visible,
       </div>
       <div class="card r" style="transition-delay:.1s">
         <div class="cico" style="background:linear-gradient(135deg,#7c3aed,#a855f7);">
-          <img src="https://i.ibb.co/d0YQ1WK6/unnamed.jpg" alt="Jogo da Veia" onerror="this.outerHTML='<span style=color:#fff;font-size:1.5rem>JV</span>'"/>
+          <!-- FIX: logo antes vinha do i.ibb.co (ImgBB), que respondia de forma instável (timeout intermitente) e o ícone sumia. Agora é servido pelo próprio site em /img/. -->
+          <img src="/img/jogo-da-veia.jpg" alt="Jogo da Veia" onerror="this.outerHTML='<span style=color:#fff;font-size:1.5rem>JV</span>'"/>
         </div>
         <h3 data-pt="Jogo da Veia" data-en="Jogo da Veia">Jogo da Veia</h3>
         <p class="cp" data-pt="Releitura moderna do jogo da velha. Modos: 1×1 local e 1×1 contra o bot. Design limpo e diversão acessível." data-en="Modern take on classic tic-tac-toe. Modes: 1×1 local and 1×1 vs bot. Clean design and accessible fun.">Releitura moderna do jogo da velha. Modos: 1×1 local e 1×1 contra o bot.</p>
@@ -2126,7 +2124,7 @@ a:focus-visible,
           <option value="empresa" data-pt="Empresa ou organização parceira" data-en="Partner company or organization">Empresa ou organização parceira</option>
           <option value="outro" data-pt="Outra ideia" data-en="Another idea">Outra ideia</option>
         </select>
-        <label for="facaMsg" class="sr-only">Mensagem</label><textarea id="facaMsg" rows="4" aria-label="Mensagem — Conte um pouco sobre você e como quer participar" placeholder="Conte um pouco sobre você e como quer participar..." data-pt-placeholder="Conte um pouco sobre você e como quer participar..." data-en-placeholder="Tell us a bit about yourself and how you want to participate..." style="width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--br);background:var(--sf2);color:var(--t1);font-size:.88rem;outline:none;resize:vertical;transition:border-color .2s;"></textarea>
+        <label for="facaMsg" class="sr-only">Mensagem</label><!-- FIX: alça de redimensionar removida a pedido; campo agora tem tamanho fixo. --><textarea id="facaMsg" rows="4" aria-label="Mensagem — Conte um pouco sobre você e como quer participar" placeholder="Conte um pouco sobre você e como quer participar..." data-pt-placeholder="Conte um pouco sobre você e como quer participar..." data-en-placeholder="Tell us a bit about yourself and how you want to participate..." style="width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--br);background:var(--sf2);color:var(--t1);font-size:.88rem;outline:none;resize:none;transition:border-color .2s;"></textarea>
 
         <!-- Seletor de canal de envio -->
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
@@ -2512,7 +2510,7 @@ a:focus-visible,
         </div>
         <div>
           <label for="proxIdeia" style="font-size:.82rem;font-weight:600;color:var(--t2);display:block;margin-bottom:5px;" data-pt="Sua ideia" data-en="Your idea">Sua ideia</label>
-          <textarea id="proxIdeia" name="ideia" rows="4" required placeholder="Conta a ideia — pode ser bem informal." data-pt="Conta a ideia — pode ser bem informal." data-en="Tell us the idea — it can be very informal." style="width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--br);background:var(--sf2);color:var(--t1);font-size:.88rem;outline:none;resize:vertical;"></textarea>
+          <!-- FIX: alça de redimensionar removida a pedido; campo agora tem tamanho fixo. --><textarea id="proxIdeia" name="ideia" rows="4" required placeholder="Conta a ideia — pode ser bem informal." data-pt="Conta a ideia — pode ser bem informal." data-en="Tell us the idea — it can be very informal." style="width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--br);background:var(--sf2);color:var(--t1);font-size:.88rem;outline:none;resize:none;"></textarea>
         </div>
         <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off"/>
         <input type="hidden" name="_subject" value="Sugestão de projeto — lucast.tech"/>
@@ -2562,7 +2560,7 @@ a:focus-visible,
         <!-- Descrição -->
         <div>
           <label for="erroMsg" style="font-size:.82rem;font-weight:600;color:var(--t2);display:block;margin-bottom:5px;" data-pt="Descreva o erro com detalhes" data-en="Describe the issue in detail">Descreva o erro com detalhes</label>
-          <textarea id="erroMsg" name="mensagem" rows="5" placeholder="O que aconteceu? Em qual tela? O que você estava fazendo quando o erro apareceu?" data-pt="O que aconteceu? Em qual tela? O que você estava fazendo quando o erro apareceu?" data-en="What happened? On which screen? What were you doing when the error occurred?" required style="width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--br);background:var(--sf2);color:var(--t1);font-size:.88rem;outline:none;resize:vertical;transition:border-color .2s;" onfocus="this.style.borderColor='var(--ac)'" onblur="this.style.borderColor='var(--br)'"></textarea>
+          <!-- FIX: alça de redimensionar removida a pedido; campo agora tem tamanho fixo. --><textarea id="erroMsg" name="mensagem" rows="5" placeholder="O que aconteceu? Em qual tela? O que você estava fazendo quando o erro apareceu?" data-pt="O que aconteceu? Em qual tela? O que você estava fazendo quando o erro apareceu?" data-en="What happened? On which screen? What were you doing when the error occurred?" required style="width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--br);background:var(--sf2);color:var(--t1);font-size:.88rem;outline:none;resize:none;transition:border-color .2s;" onfocus="this.style.borderColor='var(--ac)'" onblur="this.style.borderColor='var(--br)'"></textarea>
         </div>
 
         <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off"/>
@@ -2596,7 +2594,6 @@ a:focus-visible,
         <div class="cbox" style="margin-bottom:12px;">
           <h3 data-pt="Informações" data-en="Information">Informações</h3>
           <p data-pt="Lucas Torres Tecnologia atende de forma remota, com sede em Vitória, Espírito Santo — Brasil." data-en="Lucas Torres Technology operates remotely, based in Vitória, Espírito Santo — Brazil.">Lucas Torres Tecnologia atende de forma remota, com sede em <strong>Vitória, Espírito Santo — Brasil</strong>.</p>
-          <p data-pt="Marca em processo de registro no INPI." data-en="Brand registration currently pending at INPI.">Marca em processo de registro no INPI.</p>
         </div>
         <div class="cbox-form">
           <p data-pt="Envie uma sugestão de projeto" data-en="Send a Project Idea">Envie uma sugestão de projeto</p>
@@ -3021,13 +3018,9 @@ a:focus-visible,
   <div class="sec-wide">
     <div class="eye r" data-pt="Alcance" data-en="Reach">Alcance</div>
     <h2 class="t r" data-pt="Atendemos todo o <em>Brasil</em>" data-en="We Reach Across <em>Brazil</em>">Atendemos todo o <em>Brasil</em></h2>
-    <p class="tsub r" data-pt="Visitantes do site, usuários dos aplicativos e conexões internacionais — veja onde a Lucas Torres Tecnologia já chegou." data-en="Site visitors, app users and international connections — see where Lucas Torres Technology has already reached.">Visitantes do site, usuários dos aplicativos e conexões internacionais — veja onde a Lucas Torres Tecnologia já chegou.</p>
+    <p class="tsub r" data-pt="Visitantes do site e usuários dos aplicativos — veja onde a Lucas Torres Tecnologia já chegou." data-en="Site visitors and app users — see where Lucas Torres Technology has already reached.">Visitantes do site e usuários dos aplicativos — veja onde a Lucas Torres Tecnologia já chegou.</p>
 
-    <div class="map-tabs r">
-      <button class="map-tab on" onclick="switchMap('br')" data-pt="Brasil" data-en="Brazil">Brasil</button>
-      <button class="map-tab" onclick="switchMap('us')" data-pt="Estados Unidos" data-en="United States">Estados Unidos</button>
-    </div>
-
+    <!-- REMOVIDO: abas Brasil/EUA — o mapa dos EUA foi retirado a pedido. Fica só o mapa do Brasil (já vem com class="on"). -->
     <!-- BRASIL -->
     <div id="map-br" class="map-container on r">
       <div class="map-stats-row">
@@ -3050,28 +3043,6 @@ a:focus-visible,
       </div>
     </div>
 
-    <!-- EUA -->
-    <div id="map-us" class="map-container r">
-      <div class="map-stats-row">
-        <div class="map-stat"><div class="map-stat-n">1</div><div class="map-stat-l" data-pt="Estado conectado" data-en="Connected state">Estado conectado</div></div>
-        <div class="map-stat"><div class="map-stat-n">KY</div><div class="map-stat-l">Kentucky</div></div>
-        <div class="map-stat"><div class="map-stat-n">APH</div><div class="map-stat-l" data-pt="Conexão internacional" data-en="International connection">Conexão internacional</div></div>
-      </div>
-      <div class="map-svg-wrap" style="position:relative;">
-        <div id="map-us-tooltip" style="position:absolute;background:var(--bg);border:1px solid var(--br);border-radius:8px;padding:6px 12px;font-size:.78rem;color:var(--t1);pointer-events:none;opacity:0;transition:opacity .15s;box-shadow:0 4px 16px rgba(0,0,0,.12);white-space:nowrap;z-index:10;"></div>
-        <svg id="svgUS" viewBox="0 0 960 600" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;max-height:520px;"></svg>
-        <div class="map-legend">
-          <div class="map-legend-item"><div class="map-legend-dot" style="background:#bf5af2"></div><span>Kentucky — APH</span></div>
-          <div class="map-legend-item"><div class="map-legend-dot" style="background:var(--sf2);border:1px solid var(--br)"></div><span data-pt="Demais estados" data-en="Other states">Demais estados</span></div>
-        </div>
-        <div style="margin-top:16px;background:rgba(191,90,242,.08);border:1px solid rgba(191,90,242,.2);border-radius:12px;padding:14px 18px;">
-          <p style="font-size:.84rem;color:var(--t2);margin:0;line-height:1.7;">
-            <strong style="color:var(--t1);">American Printing House for the Blind (APH)</strong>
-            <span data-pt=" — Louisville, Kentucky. Maior organização mundial dedicada à educação de pessoas com deficiência visual. Conexão internacional da Lucas Torres Tecnologia." data-en=" — Louisville, Kentucky. The world's largest organization dedicated to education for people with visual impairments. An international connection of Lucas Torres Technology."> — Louisville, Kentucky. Maior organização mundial dedicada à educação de pessoas com deficiência visual. Conexão internacional da Lucas Torres Tecnologia.</span>
-          </p>
-        </div>
-      </div>
-    </div>
   </div>
 </div>
 
@@ -3253,54 +3224,123 @@ a:focus-visible,
   <div class="legal-wrap">
     <div class="legal-chip">Legal</div>
     <h2 data-pt="Política de Privacidade" data-en="Privacy Policy">Política de Privacidade</h2>
-    <span class="legal-date" data-pt="Última atualização: maio de 2026 · Lucas Torres Tecnologia" data-en="Last updated: May 2026 · Lucas Torres Technology">Última atualização: maio de 2026 · Lucas Torres Tecnologia</span>
+    <span class="legal-date" data-pt="Última atualização: dezembro de 2026 · Lucas Torres Tecnologia" data-en="Last updated: December 2026 · Lucas Torres Technology">Última atualização: dezembro de 2026 · Lucas Torres Tecnologia</span>
 
-    <h3 data-pt="1. Quem somos" data-en="1. Who We Are">1. Quem somos</h3>
-    <p data-pt="A Lucas Torres Tecnologia é uma empresa individual de tecnologia com sede em Vitória, Espírito Santo, Brasil, desenvolvida por Lucas Torres Costa. Este site apresenta projetos, aplicativos, publicações e serviços desenvolvidos por Lucas Torres." data-en="Lucas Torres Technology is an individual technology company based in Vitória, Espírito Santo, Brazil, developed by Lucas Torres Costa. This website presents projects, apps, publications and services developed by Lucas Torres.">A Lucas Torres Tecnologia é uma empresa individual de tecnologia com sede em Vitória, Espírito Santo, Brasil, desenvolvida por Lucas Torres Costa. Este site apresenta projetos, aplicativos, publicações e serviços desenvolvidos por Lucas Torres.</p>
+    <p data-pt="Esta política explica quais dados pessoais tratamos, para quê, com quem compartilhamos, por quanto tempo guardamos e quais são os seus direitos, nos termos da Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018). Ela vale para este site (lucast.tech) e para os formulários dele. Quando você sai do site por um link (Google Drive, Amazon, WhatsApp, YouTube, Instagram), vale a política de quem recebe você." data-en="This policy explains which personal data we process, why, who we share it with, how long we keep it and what your rights are, under Brazil's General Data Protection Law (LGPD — Lei nº 13.709/2018). It applies to this website (lucast.tech) and its forms. When you leave the site through a link (Google Drive, Amazon, WhatsApp, YouTube, Instagram), the policy of the destination applies.">Esta política explica quais dados pessoais tratamos, para quê, com quem compartilhamos, por quanto tempo guardamos e quais são os seus direitos, nos termos da Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018). Ela vale para este site (lucast.tech) e para os formulários dele. Quando você sai do site por um link (Google Drive, Amazon, WhatsApp, YouTube, Instagram), vale a política de quem recebe você.</p>
+    <div class="ibox">
+      <p data-pt="Em resumo" data-en="In short"><strong>Em resumo</strong></p>
+      <ul>
+        <li data-pt="Tratamos só o que está descrito no item 2: o que você envia nos formulários, o que você escreve quando fala com a gente por WhatsApp ou e-mail, a contagem anônima de visitas e os registros técnicos dos serviços que fazem o site funcionar." data-en="We only process what is described in item 2: what you send in the forms, what you write when you contact us by WhatsApp or email, the anonymous visit count and the technical records of the services that make the site work.">Tratamos só o que está descrito no item 2: o que você envia nos formulários, o que você escreve quando fala com a gente por WhatsApp ou e-mail, a contagem anônima de visitas e os registros técnicos dos serviços que fazem o site funcionar.</li>
+        <li data-pt="Não vendemos os seus dados e não enviamos propaganda." data-en="We do not sell your data and we do not send advertising.">Não vendemos os seus dados e não enviamos propaganda.</li>
+        <li data-pt="Este site não grava cookies próprios, não usa Google Analytics nem anúncios. Ele guarda algumas preferências no seu navegador (item 12)." data-en="This site does not set its own cookies and uses neither Google Analytics nor ads. It stores a few preferences in your browser (item 12).">Este site não grava cookies próprios, não usa Google Analytics nem anúncios. Ele guarda algumas preferências no seu navegador (item 12).</li>
+        <li data-pt="Não há exclusão automática dos dados dos formulários: apagamos quando o assunto termina ou assim que você pedir (item 5)." data-en="Form data is not deleted automatically: we delete it when the matter ends or as soon as you ask (item 5).">Não há exclusão automática dos dados dos formulários: apagamos quando o assunto termina ou assim que você pedir (item 5).</li>
+        <li data-pt="Para ver, corrigir ou apagar os seus dados, sem custo: <a href='mailto:lucastorrestecnologia01@gmail.com'>lucastorrestecnologia01@gmail.com</a> ou WhatsApp <a href='https://wa.me/5527992824883' target='_blank' rel='noopener noreferrer'>(27) 99282-4883</a> (item 6)." data-en="To see, correct or delete your data, free of charge: <a href='mailto:lucastorrestecnologia01@gmail.com'>lucastorrestecnologia01@gmail.com</a> or WhatsApp <a href='https://wa.me/5527992824883' target='_blank' rel='noopener noreferrer'>(27) 99282-4883</a> (item 6).">Para ver, corrigir ou apagar os seus dados, sem custo: <a href='mailto:lucastorrestecnologia01@gmail.com'>lucastorrestecnologia01@gmail.com</a> ou WhatsApp <a href='https://wa.me/5527992824883' target='_blank' rel='noopener noreferrer'>(27) 99282-4883</a> (item 6).</li>
+      </ul>
+    </div>
 
     <div class="legal-divider"></div>
 
-    <h3 data-pt="2. Dados que coletamos" data-en="2. Data We Collect">2. Dados que coletamos</h3>
-    <p data-pt="Este site coleta apenas dados mínimos e anônimos para funcionamento:" data-en="This site collects only minimal and anonymous data for operation:">Este site coleta apenas dados mínimos e anônimos para funcionamento:</p>
+    <h3 data-pt="1. Quem somos e quem é o controlador dos dados" data-en="1. Who we are and who controls the data">1. Quem somos e quem é o controlador dos dados</h3>
+    <p data-pt="A Lucas Torres Tecnologia é uma empresa individual de tecnologia com sede em Vitória, Espírito Santo, Brasil, desenvolvida por Lucas Torres Costa. Ela é a responsável pelo tratamento dos dados pessoais coletados por este site, na qualidade de controladora (art. 5º, VI, da LGPD)." data-en="Lucas Torres Technology is an individual technology company based in Vitória, Espírito Santo, Brazil, developed by Lucas Torres Costa. It is responsible for the personal data collected by this site, as the controller (art. 5, VI, of the LGPD).">A Lucas Torres Tecnologia é uma empresa individual de tecnologia com sede em Vitória, Espírito Santo, Brasil, desenvolvida por Lucas Torres Costa. Ela é a responsável pelo tratamento dos dados pessoais coletados por este site, na qualidade de controladora (art. 5º, VI, da LGPD).</p>
+    <p data-pt="Não há encarregado (DPO) designado. O canal abaixo faz esse papel: recebe os pedidos dos titulares e as comunicações da ANPD. Canal para assuntos de privacidade: <a href='mailto:lucastorrestecnologia01@gmail.com'>lucastorrestecnologia01@gmail.com</a> · WhatsApp <a href='https://wa.me/5527992824883' target='_blank' rel='noopener noreferrer'>(27) 99282-4883</a>." data-en="No data protection officer (DPO) has been designated. The channel below plays that role: it receives data subject requests and communications from the ANPD. Privacy contact: <a href='mailto:lucastorrestecnologia01@gmail.com'>lucastorrestecnologia01@gmail.com</a> · WhatsApp <a href='https://wa.me/5527992824883' target='_blank' rel='noopener noreferrer'>(27) 99282-4883</a>.">Não há encarregado (DPO) designado. O canal abaixo faz esse papel: recebe os pedidos dos titulares e as comunicações da ANPD. Canal para assuntos de privacidade: <a href='mailto:lucastorrestecnologia01@gmail.com'>lucastorrestecnologia01@gmail.com</a> · WhatsApp <a href='https://wa.me/5527992824883' target='_blank' rel='noopener noreferrer'>(27) 99282-4883</a>.</p>
+
+    <div class="legal-divider"></div>
+
+    <h3 data-pt="2. Que dados tratamos e para quê" data-en="2. Which data we process and why">2. Que dados tratamos e para quê</h3>
+    <p data-pt="Este site não vende nada nem recebe pagamentos. Só tratamos os dados abaixo:" data-en="This site sells nothing and receives no payments. We only process the data below:">Este site não vende nada nem recebe pagamentos. Só tratamos os dados abaixo:</p>
     <ul>
-      <li data-pt="Contador de visitas anônimo — sem identificação pessoal, apenas contagem total de acessos ao site." data-en="Anonymous visit counter — no personal identification, only a total access count.">Contador de visitas anônimo — sem identificação pessoal, apenas contagem total de acessos ao site.</li>
-      <li data-pt="Preferências locais — idioma e modo de acessibilidade escolhidos pelo usuário, armazenados apenas no seu próprio dispositivo (localStorage)." data-en="Local preferences — language and accessibility mode chosen by the user, stored only on your own device (localStorage).">Preferências locais — idioma e modo de acessibilidade, armazenados apenas no seu dispositivo (localStorage).</li>
-      <li data-pt="Dados de contato — apenas quando você nos envia um e-mail ou mensagem voluntariamente." data-en="Contact data — only when you voluntarily send us an email or message.">Dados de contato — apenas quando você nos envia um e-mail ou mensagem voluntariamente.</li>
+      <li data-pt="Relatar erro — nome, e-mail para retorno, aplicativo com problema e os detalhes que você escrever. Finalidade: entender e corrigir o problema e responder a você." data-en="Report a bug — name, email for reply, the app with the issue and the details you write. Purpose: understand and fix the problem and reply to you.">Relatar erro — nome, e-mail para retorno, aplicativo com problema e os detalhes que você escrever. Finalidade: entender e corrigir o problema e responder a você.</li>
+      <li data-pt="Próximos projetos — nome, contato (e-mail ou WhatsApp) e a ideia que você escrever. Finalidade: ler a sugestão e, se for o caso, retornar." data-en="Next projects — name, contact (email or WhatsApp) and the idea you write. Purpose: read the suggestion and, if applicable, reply.">Próximos projetos — nome, contato (e-mail ou WhatsApp) e a ideia que você escrever. Finalidade: ler a sugestão e, se for o caso, retornar.</li>
+      <li data-pt="Faça parte — nome, contato, como você quer contribuir e a mensagem. Finalidade: responder ao seu interesse em participar. Se você escolher o WhatsApp, o site só abre o aplicativo com o seu nome e o tipo de contribuição já escritos; nada é enviado até você tocar em enviar." data-en="Join us — name, contact, how you want to contribute and your message. Purpose: reply to your interest in taking part. If you choose WhatsApp, the site only opens the app with your name and type of contribution already typed; nothing is sent until you tap send.">Faça parte — nome, contato, como você quer contribuir e a mensagem. Finalidade: responder ao seu interesse em participar. Se você escolher o WhatsApp, o site só abre o aplicativo com o seu nome e o tipo de contribuição já escritos; nada é enviado até você tocar em enviar.</li>
+      <li data-pt="Conversas por WhatsApp e e-mail — os botões e links do site abrem o WhatsApp (da Meta) ou o seu aplicativo de e-mail, fora deste site. Quando você nos escreve, recebemos o seu número ou e-mail, o nome do seu perfil e o que você escrever, e usamos isso só para responder ao seu pedido." data-en="WhatsApp and email conversations — the site's buttons and links open WhatsApp (by Meta) or your email app, outside this site. When you write to us, we receive your number or email, your profile name and what you write, and use it only to answer your request.">Conversas por WhatsApp e e-mail — os botões e links do site abrem o WhatsApp (da Meta) ou o seu aplicativo de e-mail, fora deste site. Quando você nos escreve, recebemos o seu número ou e-mail, o nome do seu perfil e o que você escrever, e usamos isso só para responder ao seu pedido.</li>
+      <li data-pt="Contador de visitas — a cada abertura do site, o número total de acessos aumenta em um. Não há nome nem conta; o serviço do contador (item 4) recebe o endereço IP de quem acessa, como acontece com qualquer site. A simulação de baixa visão também tem uma contagem anônima de usos." data-en="Visit counter — each time the site is opened, the total access number goes up by one. There is no name or account; the counter service (item 4) receives the IP address of whoever visits, as with any website. The low vision simulation also has an anonymous usage count.">Contador de visitas — a cada abertura do site, o número total de acessos aumenta em um. Não há nome nem conta; o serviço do contador (item 4) recebe o endereço IP de quem acessa, como acontece com qualquer site. A simulação de baixa visão também tem uma contagem anônima de usos.</li>
+      <li data-pt="Registros técnicos — para entregar páginas, imagens e arquivos, os serviços de hospedagem e de arquivos (item 4) recebem o endereço IP e dados técnicos do navegador de quem acessa." data-en="Technical records — to deliver pages, images and files, the hosting and file services (item 4) receive the IP address and technical browser data of whoever visits.">Registros técnicos — para entregar páginas, imagens e arquivos, os serviços de hospedagem e de arquivos (item 4) recebem o endereço IP e dados técnicos do navegador de quem acessa.</li>
     </ul>
-    <p data-pt="Não coletamos nome, CPF, endereço, dados bancários ou qualquer informação sensível automaticamente." data-en="We do not automatically collect names, ID numbers, addresses, banking details or any sensitive information.">Não coletamos nome, CPF, endereço, dados bancários ou qualquer informação sensível automaticamente.</p>
+    <p data-pt="Não pedimos CPF, endereço, dados bancários nem informações sensíveis. Evite escrevê-los nos campos de texto." data-en="We do not ask for ID numbers, addresses, banking details or sensitive information. Please avoid writing them in the text fields.">Não pedimos CPF, endereço, dados bancários nem informações sensíveis. Evite escrevê-los nos campos de texto.</p>
 
     <div class="legal-divider"></div>
 
-    <h3 data-pt="3. Cookies" data-en="3. Cookies">3. Cookies</h3>
-    <p data-pt="Utilizamos apenas cookies essenciais — necessários para o funcionamento básico do site, como salvar sua preferência de idioma e tema. Não utilizamos cookies de rastreamento, publicidade ou análise comportamental." data-en="We use only essential cookies — necessary for basic site functionality, such as saving your language and theme preference. We do not use tracking, advertising or behavioral analysis cookies.">Utilizamos apenas cookies essenciais para funcionamento básico do site. Não utilizamos cookies de rastreamento, publicidade ou análise comportamental.</p>
-
-    <div class="legal-divider"></div>
-
-    <h3 data-pt="4. Como usamos os dados" data-en="4. How We Use Data">4. Como usamos os dados</h3>
-    <p data-pt="Os dados coletados são usados exclusivamente para:" data-en="Collected data is used exclusively to:">Os dados coletados são usados exclusivamente para:</p>
+    <h3 data-pt="3. Base legal para o tratamento" data-en="3. Legal basis for processing">3. Base legal para o tratamento</h3>
     <ul>
-      <li data-pt="Exibir o contador de visitas do site" data-en="Display the site visit counter">Exibir o contador de visitas do site</li>
-      <li data-pt="Lembrar suas preferências de idioma e acessibilidade" data-en="Remember your language and accessibility preferences">Lembrar suas preferências de idioma e acessibilidade</li>
-      <li data-pt="Responder mensagens de contato enviadas voluntariamente" data-en="Reply to contact messages sent voluntarily">Responder mensagens de contato enviadas voluntariamente</li>
+      <li data-pt="Formulários e mensagens (Relatar erro, Próximos projetos, Faça parte, WhatsApp e e-mail): consentimento (art. 7º, I, da LGPD), dado ao preencher e enviar; e, quando você pede um orçamento, procedimentos preliminares de um contrato, a seu pedido (art. 7º, V)." data-en="Forms and messages (Report a bug, Next projects, Join us, WhatsApp and email): consent (art. 7, I, of the LGPD), given when you fill in and send; and, when you ask for a quote, preliminary procedures of a contract at your request (art. 7, V).">Formulários e mensagens (Relatar erro, Próximos projetos, Faça parte, WhatsApp e e-mail): consentimento (art. 7º, I, da LGPD), dado ao preencher e enviar; e, quando você pede um orçamento, procedimentos preliminares de um contrato, a seu pedido (art. 7º, V).</li>
+      <li data-pt="Contador anônimo de visitas e registros técnicos de hospedagem: legítimo interesse em manter o site no ar, medir o alcance sem identificar ninguém e protegê-lo (art. 7º, IX, e art. 10), sempre com o mínimo de dados e com o seu direito de se opor (item 6)." data-en="Anonymous visit counter and technical hosting records: legitimate interest in keeping the site running, measuring reach without identifying anyone and protecting it (art. 7, IX, and art. 10), always with minimum data and with your right to object (item 6).">Contador anônimo de visitas e registros técnicos de hospedagem: legítimo interesse em manter o site no ar, medir o alcance sem identificar ninguém e protegê-lo (art. 7º, IX, e art. 10), sempre com o mínimo de dados e com o seu direito de se opor (item 6).</li>
     </ul>
-    <p data-pt="Nenhum dado é vendido, compartilhado ou utilizado para fins comerciais ou publicitários." data-en="No data is sold, shared or used for commercial or advertising purposes.">Nenhum dado é vendido, compartilhado ou utilizado para fins comerciais ou publicitários.</p>
+    <p data-pt="Nos formulários, você pode simplesmente não preencher, sem qualquer prejuízo ao uso do site, e pode revogar o consentimento depois (item 6)." data-en="In the forms, you can simply not fill them in, with no harm to your use of the site, and you can revoke consent later (item 6).">Nos formulários, você pode simplesmente não preencher, sem qualquer prejuízo ao uso do site, e pode revogar o consentimento depois (item 6).</p>
 
     <div class="legal-divider"></div>
 
-    <h3 data-pt="5. Seus direitos (LGPD)" data-en="5. Your Rights (LGPD)">5. Seus direitos (LGPD)</h3>
-    <p data-pt="De acordo com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018), você tem direito a:" data-en="In accordance with Brazil's General Data Protection Law (Lei nº 13.709/2018), you have the right to:">De acordo com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018), você tem direito a:</p>
+    <h3 data-pt="4. Com quem compartilhamos os dados" data-en="4. Who we share data with">4. Com quem compartilhamos os dados</h3>
+    <p data-pt="Não vendemos nem alugamos dados. Para o site funcionar, usamos serviços de terceiros, que tratam os dados só para prestar o serviço deles:" data-en="We do not sell or rent data. To make the site work, we use third-party services, which process data only to provide their service:">Não vendemos nem alugamos dados. Para o site funcionar, usamos serviços de terceiros, que tratam os dados só para prestar o serviço deles:</p>
     <ul>
-      <li data-pt="Saber quais dados seus foram coletados" data-en="Know which of your data was collected">Saber quais dados seus foram coletados</li>
-      <li data-pt="Solicitar a exclusão dos seus dados" data-en="Request deletion of your data">Solicitar a exclusão dos seus dados</li>
-      <li data-pt="Revogar seu consentimento a qualquer momento" data-en="Revoke your consent at any time">Revogar seu consentimento a qualquer momento</li>
+      <li data-pt="Formspree — recebe os envios dos formulários (nome, contato, mensagem e dados técnicos, como o endereço IP), guarda esses envios e os encaminha por e-mail para Lucas." data-en="Formspree — receives the form submissions (name, contact, message and technical data, such as the IP address), stores them and forwards them by email to Lucas.">Formspree — recebe os envios dos formulários (nome, contato, mensagem e dados técnicos, como o endereço IP), guarda esses envios e os encaminha por e-mail para Lucas.</li>
+      <li data-pt="Netlify — hospedagem do site; recebe o endereço IP e dados técnicos de quem acessa." data-en="Netlify — site hosting; receives the IP address and technical data of whoever visits.">Netlify — hospedagem do site; recebe o endereço IP e dados técnicos de quem acessa.</li>
+      <li data-pt="CounterAPI e jsDelivr — o contador de visitas; o script vem do jsDelivr e a contagem é feita no CounterAPI. Recebem o endereço IP de quem acessa." data-en="CounterAPI and jsDelivr — the visit counter; the script comes from jsDelivr and the counting is done at CounterAPI. They receive the IP address of whoever visits.">CounterAPI e jsDelivr — o contador de visitas; o script vem do jsDelivr e a contagem é feita no CounterAPI. Recebem o endereço IP de quem acessa.</li>
+      <li data-pt="ImgBB — hospeda imagens do site; ao carregar uma imagem, recebe o endereço IP e dados técnicos do navegador." data-en="ImgBB — hosts site images; when an image loads, it receives the IP address and technical browser data.">ImgBB — hospeda imagens do site; ao carregar uma imagem, recebe o endereço IP e dados técnicos do navegador.</li>
+      <li data-pt="Cloudflare (cdnjs) e GitHub — entregam as bibliotecas e os dados do mapa da página Nosso Alcance; recebem o endereço IP de quem abre essa página." data-en="Cloudflare (cdnjs) and GitHub — deliver the libraries and data for the map on the Our Reach page; they receive the IP address of whoever opens that page.">Cloudflare (cdnjs) e GitHub — entregam as bibliotecas e os dados do mapa da página Nosso Alcance; recebem o endereço IP de quem abre essa página.</li>
+      <li data-pt="WhatsApp (Meta), Google Drive, Amazon, YouTube e Instagram — só entram em ação quando você toca em um link ou botão que leva até eles. A partir daí vale a política de cada um." data-en="WhatsApp (Meta), Google Drive, Amazon, YouTube and Instagram — they only come into play when you tap a link or button that takes you to them. From there, each one's own policy applies.">WhatsApp (Meta), Google Drive, Amazon, YouTube e Instagram — só entram em ação quando você toca em um link ou botão que leva até eles. A partir daí vale a política de cada um.</li>
     </ul>
-    <p data-pt="Para exercer qualquer um desses direitos, entre em contato pelo e-mail abaixo." data-en="To exercise any of these rights, contact us at the email below.">Para exercer qualquer um desses direitos, entre em contato pelo e-mail abaixo.</p>
+    <p data-pt="Alguns desses serviços podem tratar dados em outros países. Nesses casos, além da política de cada um, vale a LGPD sobre transferência internacional de dados (art. 33)." data-en="Some of these services may process data in other countries. In those cases, besides each one's own policy, the LGPD rules on international data transfer apply (art. 33).">Alguns desses serviços podem tratar dados em outros países. Nesses casos, além da política de cada um, vale a LGPD sobre transferência internacional de dados (art. 33).</p>
 
     <div class="legal-divider"></div>
 
-    <h3 data-pt="6. Contato" data-en="6. Contact">6. Contato</h3>
-    <p><a href="mailto:lucastorrestecnologia01@gmail.com">lucastorrestecnologia01@gmail.com</a></p>
-    <p data-pt="Respondemos em até 48 horas úteis." data-en="We respond within 48 business hours.">Respondemos em até 48 horas úteis.</p>
+    <h3 data-pt="5. Por quanto tempo guardamos os dados" data-en="5. How long we keep data">5. Por quanto tempo guardamos os dados</h3>
+    <ul>
+      <li data-pt="Mensagens dos formulários e e-mails: guardados enquanto forem necessários para responder e acompanhar o assunto. Não há exclusão automática: apagamos quando o assunto termina ou quando você pedir. Se pedir, também solicitamos a exclusão no Formspree." data-en="Form messages and emails: kept while needed to reply and follow up on the matter. There is no automatic deletion: we delete them when the matter ends or when you ask. If you ask, we also request deletion at Formspree.">Mensagens dos formulários e e-mails: guardados enquanto forem necessários para responder e acompanhar o assunto. Não há exclusão automática: apagamos quando o assunto termina ou quando você pedir. Se pedir, também solicitamos a exclusão no Formspree.</li>
+      <li data-pt="Contador de visitas: guardamos só o número total de acessos, sem ligação com uma pessoa." data-en="Visit counter: we only keep the total number of visits, not linked to any person.">Contador de visitas: guardamos só o número total de acessos, sem ligação com uma pessoa.</li>
+      <li data-pt="Preferências no navegador: ficam no seu aparelho até você limpar os dados do navegador (item 12)." data-en="Browser preferences: they stay on your device until you clear your browser data (item 12).">Preferências no navegador: ficam no seu aparelho até você limpar os dados do navegador (item 12).</li>
+      <li data-pt="Registros técnicos dos serviços do item 4: pelo prazo definido na política de cada um." data-en="Technical records of the services in item 4: for the period set by each one's own policy.">Registros técnicos dos serviços do item 4: pelo prazo definido na política de cada um.</li>
+    </ul>
+    <p data-pt="Depois desses prazos, os dados são eliminados ou anonimizados, salvo se a lei exigir guardá-los (art. 16 da LGPD)." data-en="After these periods, data is deleted or anonymized, unless the law requires it to be kept (art. 16 of the LGPD).">Depois desses prazos, os dados são eliminados ou anonimizados, salvo se a lei exigir guardá-los (art. 16 da LGPD).</p>
+
+    <div class="legal-divider"></div>
+
+    <h3 data-pt="6. Seus direitos como titular dos dados" data-en="6. Your rights as a data subject">6. Seus direitos como titular dos dados</h3>
+    <p data-pt="Nos termos do art. 18 da LGPD, você pode pedir, por <a href='mailto:lucastorrestecnologia01@gmail.com'>lucastorrestecnologia01@gmail.com</a> ou WhatsApp <a href='https://wa.me/5527992824883' target='_blank' rel='noopener noreferrer'>(27) 99282-4883</a>:" data-en="Under art. 18 of the LGPD, you can ask, by <a href='mailto:lucastorrestecnologia01@gmail.com'>lucastorrestecnologia01@gmail.com</a> or WhatsApp <a href='https://wa.me/5527992824883' target='_blank' rel='noopener noreferrer'>(27) 99282-4883</a>, for:">Nos termos do art. 18 da LGPD, você pode pedir, por <a href='mailto:lucastorrestecnologia01@gmail.com'>lucastorrestecnologia01@gmail.com</a> ou WhatsApp <a href='https://wa.me/5527992824883' target='_blank' rel='noopener noreferrer'>(27) 99282-4883</a>:</p>
+    <ul>
+      <li data-pt="Confirmação de que tratamos dados seus e acesso a eles;" data-en="Confirmation that we process your data and access to it;">Confirmação de que tratamos dados seus e acesso a eles;</li>
+      <li data-pt="Correção de dados incompletos, inexatos ou desatualizados;" data-en="Correction of incomplete, inaccurate or outdated data;">Correção de dados incompletos, inexatos ou desatualizados;</li>
+      <li data-pt="Anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade com a lei;" data-en="Anonymization, blocking or deletion of unnecessary or excessive data, or data processed in breach of the law;">Anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade com a lei;</li>
+      <li data-pt="Portabilidade dos dados a outro fornecedor;" data-en="Portability of your data to another provider;">Portabilidade dos dados a outro fornecedor;</li>
+      <li data-pt="Eliminação dos dados tratados com base no seu consentimento;" data-en="Deletion of data processed on the basis of your consent;">Eliminação dos dados tratados com base no seu consentimento;</li>
+      <li data-pt="Informação sobre com quem compartilhamos os seus dados e sobre a possibilidade de não dar o consentimento e as consequências;" data-en="Information about who we share your data with and about the possibility of not giving consent and its consequences;">Informação sobre com quem compartilhamos os seus dados e sobre a possibilidade de não dar o consentimento e as consequências;</li>
+      <li data-pt="Revogação do consentimento a qualquer momento, de forma gratuita e facilitada;" data-en="Revocation of consent at any time, free of charge and easily;">Revogação do consentimento a qualquer momento, de forma gratuita e facilitada;</li>
+      <li data-pt="Oposição ao tratamento feito com base no legítimo interesse." data-en="Objection to processing based on legitimate interest.">Oposição ao tratamento feito com base no legítimo interesse.</li>
+    </ul>
+    <p data-pt="Todos esses pedidos são atendidos sem nenhum custo (art. 18, § 5º). Para proteger você, podemos pedir uma confirmação de que o pedido é seu, por exemplo o e-mail ou o contato informado no formulário. Respondemos de imediato, em formato simplificado, ou com a declaração completa em até 15 dias (art. 19). Aqui não tomamos decisões automatizadas com base no seu perfil." data-en="All of these requests are handled free of charge (art. 18, § 5). To protect you, we may ask for confirmation that the request is yours, for example the email or contact given in the form. We reply immediately, in simplified form, or with the full statement within 15 days (art. 19). We do not make automated decisions based on your profile.">Todos esses pedidos são atendidos sem nenhum custo (art. 18, § 5º). Para proteger você, podemos pedir uma confirmação de que o pedido é seu, por exemplo o e-mail ou o contato informado no formulário. Respondemos de imediato, em formato simplificado, ou com a declaração completa em até 15 dias (art. 19). Aqui não tomamos decisões automatizadas com base no seu perfil.</p>
+
+    <div class="legal-divider"></div>
+
+    <h3 data-pt="7. Segurança dos dados" data-en="7. Data security">7. Segurança dos dados</h3>
+    <p data-pt="Adotamos medidas técnicas e administrativas para proteger os dados pessoais contra acessos não autorizados e situações acidentais ou ilícitas de destruição, perda, alteração ou comunicação (art. 46 da LGPD). Entre elas: conexão criptografada (HTTPS); site sem banco de dados próprio e sem área de login; formulários enviados por conexão criptografada ao Formspree; e acesso aos envios restrito a Lucas." data-en="We adopt technical and administrative measures to protect personal data against unauthorized access and accidental or unlawful destruction, loss, alteration or disclosure (art. 46 of the LGPD). Among them: encrypted connection (HTTPS); a site with no database of its own and no login area; forms sent over an encrypted connection to Formspree; and access to submissions restricted to Lucas.">Adotamos medidas técnicas e administrativas para proteger os dados pessoais contra acessos não autorizados e situações acidentais ou ilícitas de destruição, perda, alteração ou comunicação (art. 46 da LGPD). Entre elas: conexão criptografada (HTTPS); site sem banco de dados próprio e sem área de login; formulários enviados por conexão criptografada ao Formspree; e acesso aos envios restrito a Lucas.</p>
+    <p data-pt="Se acontecer um incidente de segurança que possa trazer risco ou dano relevante a você, comunicaremos a Autoridade Nacional de Proteção de Dados (ANPD) e as pessoas afetadas, como manda o art. 48 da LGPD." data-en="If a security incident occurs that may bring relevant risk or harm to you, we will notify the National Data Protection Authority (ANPD) and the affected people, as required by art. 48 of the LGPD.">Se acontecer um incidente de segurança que possa trazer risco ou dano relevante a você, comunicaremos a Autoridade Nacional de Proteção de Dados (ANPD) e as pessoas afetadas, como manda o art. 48 da LGPD.</p>
+
+    <div class="legal-divider"></div>
+
+    <h3 data-pt="8. Crianças e adolescentes" data-en="8. Children and teenagers">8. Crianças e adolescentes</h3>
+    <p data-pt="O site pode ser lido por qualquer pessoa, mas os formulários são para quem quer falar com a gente. Se você tem menos de 18 anos, peça para um dos pais ou responsável saber antes de enviar dados pessoais. Dados de crianças só são tratados com o consentimento específico de um dos pais ou responsável (art. 14 da LGPD); se percebermos que recebemos dados de uma criança sem essa autorização, apagamos." data-en="The site can be read by anyone, but the forms are for people who want to talk to us. If you are under 18, ask a parent or guardian to know before you send personal data. Children's data is only processed with the specific consent of a parent or guardian (art. 14 of the LGPD); if we notice we received a child's data without that authorization, we delete it.">O site pode ser lido por qualquer pessoa, mas os formulários são para quem quer falar com a gente. Se você tem menos de 18 anos, peça para um dos pais ou responsável saber antes de enviar dados pessoais. Dados de crianças só são tratados com o consentimento específico de um dos pais ou responsável (art. 14 da LGPD); se percebermos que recebemos dados de uma criança sem essa autorização, apagamos.</p>
+
+    <div class="legal-divider"></div>
+
+    <h3 data-pt="9. Legislação aplicável: Brasil e visitantes de fora do país" data-en="9. Applicable law: Brazil and visitors from abroad">9. Legislação aplicável: Brasil e visitantes de fora do país</h3>
+    <p data-pt="O site é operado do Brasil e segue a legislação brasileira, em especial a LGPD. Quem acessa de outro país pode usar os mesmos canais do item 11 para exercer os direitos do item 6." data-en="The site is operated from Brazil and follows Brazilian law, especially the LGPD. People visiting from other countries can use the same channels in item 11 to exercise the rights in item 6.">O site é operado do Brasil e segue a legislação brasileira, em especial a LGPD. Quem acessa de outro país pode usar os mesmos canais do item 11 para exercer os direitos do item 6.</p>
+
+    <div class="legal-divider"></div>
+
+    <h3 data-pt="10. Alterações nesta política" data-en="10. Changes to this policy">10. Alterações nesta política</h3>
+    <p data-pt="Podemos atualizar esta política. A data de atualização fica no topo desta página, e mudanças relevantes são avisadas no próprio site." data-en="We may update this policy. The update date is at the top of this page, and relevant changes are announced on the site itself.">Podemos atualizar esta política. A data de atualização fica no topo desta página, e mudanças relevantes são avisadas no próprio site.</p>
+
+    <div class="legal-divider"></div>
+
+    <h3 data-pt="11. Contato e reclamações" data-en="11. Contact and complaints">11. Contato e reclamações</h3>
+    <p data-pt="<a href='mailto:lucastorrestecnologia01@gmail.com'>lucastorrestecnologia01@gmail.com</a> · WhatsApp <a href='https://wa.me/5527992824883' target='_blank' rel='noopener noreferrer'>(27) 99282-4883</a>. Respondemos em até 48 horas úteis." data-en="<a href='mailto:lucastorrestecnologia01@gmail.com'>lucastorrestecnologia01@gmail.com</a> · WhatsApp <a href='https://wa.me/5527992824883' target='_blank' rel='noopener noreferrer'>(27) 99282-4883</a>. We reply within 48 business hours."><a href='mailto:lucastorrestecnologia01@gmail.com'>lucastorrestecnologia01@gmail.com</a> · WhatsApp <a href='https://wa.me/5527992824883' target='_blank' rel='noopener noreferrer'>(27) 99282-4883</a>. Respondemos em até 48 horas úteis.</p>
+    <p data-pt="Se não ficar satisfeito com a resposta, você pode reclamar na ANPD (gov.br/anpd) e nos órgãos de defesa do consumidor, como o Procon." data-en="If you are not satisfied with the reply, you can complain to the ANPD (gov.br/anpd) and to consumer protection bodies, such as Procon.">Se não ficar satisfeito com a resposta, você pode reclamar na ANPD (gov.br/anpd) e nos órgãos de defesa do consumidor, como o Procon.</p>
+
+    <div class="legal-divider"></div>
+
+    <h3 data-pt="12. Cookies e armazenamento no navegador" data-en="12. Cookies and browser storage">12. Cookies e armazenamento no navegador</h3>
+    <p data-pt="Este site não grava cookies próprios de rastreamento ou publicidade e não usa Google Analytics nem pixels de anúncios. Os serviços do item 4 podem registrar o endereço IP ao entregar arquivos, como em qualquer site." data-en="This site does not set its own tracking or advertising cookies and does not use Google Analytics or advertising pixels. The services in item 4 may record the IP address when delivering files, as on any website.">Este site não grava cookies próprios de rastreamento ou publicidade e não usa Google Analytics nem pixels de anúncios. Os serviços do item 4 podem registrar o endereço IP ao entregar arquivos, como em qualquer site.</p>
+    <p data-pt="Para funcionar, o site guarda no seu navegador (localStorage): o idioma e os modos de acessibilidade que você escolher; a sua escolha no aviso de cookies; a hora do último envio de formulário, usada para um intervalo de 45 segundos contra reenvio acidental; o último número do contador, para mostrá-lo mais rápido; e uma cópia dos dados do mapa do Brasil. Nada disso identifica você nem sai do seu navegador. Você pode apagar tudo nas configurações do navegador, em dados de sites." data-en="To work, the site stores in your browser (localStorage): the language and accessibility modes you choose; your choice in the cookie notice; the time of the last form submission, used for a 45-second interval against accidental resubmission; the last counter number, to show it faster; and a copy of the Brazil map data. None of this identifies you or leaves your browser. You can delete everything in your browser settings, under site data.">Para funcionar, o site guarda no seu navegador (localStorage): o idioma e os modos de acessibilidade que você escolher; a sua escolha no aviso de cookies; a hora do último envio de formulário, usada para um intervalo de 45 segundos contra reenvio acidental; o último número do contador, para mostrá-lo mais rápido; e uma cópia dos dados do mapa do Brasil. Nada disso identifica você nem sai do seu navegador. Você pode apagar tudo nas configurações do navegador, em dados de sites.</p>
+    <p data-pt="O aviso de cookies guarda apenas a sua escolha. Recusar não desliga o contador anônimo de visitas nem os serviços do item 4, porque eles não dependem de cookies para funcionar." data-en="The cookie notice only stores your choice. Declining does not turn off the anonymous visit counter or the services in item 4, because they do not depend on cookies to work.">O aviso de cookies guarda apenas a sua escolha. Recusar não desliga o contador anônimo de visitas nem os serviços do item 4, porque eles não dependem de cookies para funcionar.</p>
 
     <div style="margin-top:32px;">
       <a href="/termos" onclick="show('termos');return false;" class="btn bo" style="margin-right:10px;" data-pt="Ver Termos de Uso" data-en="View Terms of Use">Ver Termos de Uso</a>
@@ -3386,7 +3426,7 @@ a:focus-visible,
 
       <!-- Placar topo -->
       <div id="quiz-scorebar" style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;padding-bottom:16px;border-bottom:1px solid var(--br);">
-        <span style="font-size:.82rem;color:var(--t2);">Pergunta <strong id="quiz-qnum">1</strong>/10</span>
+        <span style="font-size:.82rem;color:var(--t2);">Pergunta <strong id="quiz-qnum">1</strong>/9</span><!-- FIX: era /10; uma pergunta foi removida a pedido, o quiz agora tem 9 -->
         <span style="font-size:.82rem;color:var(--t2);"><strong id="quiz-correct">0</strong> &nbsp;<strong id="quiz-wrong">0</strong></span>
       </div>
 
@@ -3548,7 +3588,7 @@ a:focus-visible,
           <span class="faq-arrow">▾</span>
         </button>
         <div class="faq-a">
-          <p data-pt="Lucas é o fundador da Lucas Torres Tecnologia. Tem 15 anos, mora em Vitória (ES) e desenvolve tecnologia acessível desde os 10 anos. Criou 3 aplicativos, publicou um livro e foi reconhecido pelo Instituto Benjamin Constant. Também estabeleceu contato direto com a American Printing House for the Blind (EUA), a maior organização mundial de tecnologia assistiva para cegos." data-en="Lucas is the founder of Lucas Torres Technology. He's 15 years old, lives in Vitória (ES) and has been developing accessible technology since age 10. He created 3 apps, published a book and was recognized by the Benjamin Constant Institute. He also established direct contact with the American Printing House for the Blind (USA), the world's largest assistive technology organization for the blind.">Lucas é o fundador da Lucas Torres Tecnologia. Tem 15 anos, mora em Vitória (ES) e desenvolve tecnologia acessível desde os 10 anos. Criou 3 aplicativos, publicou um livro e foi reconhecido pelo Instituto Benjamin Constant. Também estabeleceu contato direto com a American Printing House for the Blind (EUA), a maior organização mundial de tecnologia assistiva para cegos.</p>
+          <p data-pt="Lucas é o fundador da Lucas Torres Tecnologia. Tem 15 anos, mora em Vitória (ES) e desenvolve tecnologia acessível desde os 10 anos. Criou 3 aplicativos, publicou um livro e foi reconhecido pelo Instituto Benjamin Constant." data-en="Lucas is the founder of Lucas Torres Technology. He's 15 years old, lives in Vitória (ES) and has been developing accessible technology since age 10. He created 3 apps, published a book and was recognized by the Benjamin Constant Institute.">Lucas é o fundador da Lucas Torres Tecnologia. Tem 15 anos, mora em Vitória (ES) e desenvolve tecnologia acessível desde os 10 anos. Criou 3 aplicativos, publicou um livro e foi reconhecido pelo Instituto Benjamin Constant.</p>
           <div style="margin-top:10px;"><a href="/sobre" class="btn bo" style="font-size:.82rem;" onclick="show('sobre');return false;" data-pt="Sobre Lucas" data-en="About Lucas">Sobre Lucas</a></div>
         </div>
       </div>
@@ -3579,199 +3619,7 @@ a:focus-visible,
   </div>
 </div>
 
-<!-- ████ INPI ████ -->
-<div id="pg-inpi" class="page">
-  <div class="sec" style="max-width:860px;margin:0 auto;">
-    <div class="eye r" data-pt="Marca Registrada" data-en="Trademark">Marca Registrada</div>
-    <h2 class="t r" data-pt="Registro <em>INPI</em>" data-en="INPI <em>Trademark</em>">Registro <em>INPI</em></h2>
-    <p class="tsub r" data-pt="Acompanhe em tempo real o processo de registro da marca LT junto ao Instituto Nacional da Propriedade Industrial." data-en="Follow in real time the LT trademark registration process at Brazil's National Institute of Industrial Property.">Acompanhe em tempo real o processo de registro da marca LT junto ao Instituto Nacional da Propriedade Industrial.</p>
-
-    <!-- STATUS PRINCIPAL -->
-    <div class="r" style="background:linear-gradient(135deg,rgba(0,113,227,.08),rgba(52,199,89,.06));border:2px solid rgba(0,113,227,.2);border-radius:20px;padding:28px 26px;margin-bottom:28px;">
-      <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:20px;">
-        <div style="width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,#0071e3,#34aadc);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="13" x2="15" y2="13"/><line x1="9" y1="17" x2="15" y2="17"/></svg>
-        </div>
-        <div>
-          <div style="font-size:.76rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ac);margin-bottom:2px;" data-pt="Processo nº" data-en="Process No.">Processo nº</div>
-          <div style="font-family:Arial,Helvetica,sans-serif;font-size:1.6rem;color:var(--t1);line-height:1;">938413562</div>
-        </div>
-        <div style="margin-left:auto;">
-          <span style="display:inline-flex;align-items:center;gap:6px;background:rgba(255,149,0,.12);border:1px solid rgba(255,149,0,.35);border-radius:50px;padding:6px 14px;font-size:.78rem;font-weight:700;color:#9a5b00;">
-            <span style="width:7px;height:7px;border-radius:50%;background:#ff9500;display:inline-block;"></span>
-            <span data-pt="Indeferido · em recurso" data-en="Rejected · under appeal">Indeferido · em recurso</span>
-          </span>
-        </div>
-      </div>
-
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;">
-        <div style="background:var(--bg);border-radius:12px;padding:14px 16px;border:1px solid var(--br);">
-          <div style="font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--t3);margin-bottom:4px;" data-pt="Marca" data-en="Brand">Marca</div>
-          <div style="font-size:1.1rem;font-weight:700;color:var(--t1);">L T</div>
-        </div>
-        <div style="background:var(--bg);border-radius:12px;padding:14px 16px;border:1px solid var(--br);">
-          <div style="font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--t3);margin-bottom:4px;" data-pt="Apresentação" data-en="Presentation">Apresentação</div>
-          <div style="font-size:.9rem;font-weight:600;color:var(--t1);" data-pt="Mista" data-en="Mixed">Mista</div>
-        </div>
-        <div style="background:var(--bg);border-radius:12px;padding:14px 16px;border:1px solid var(--br);">
-          <div style="font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--t3);margin-bottom:4px;" data-pt="Titular" data-en="Holder">Titular</div>
-          <div style="font-size:.9rem;font-weight:600;color:var(--t1);">Lucas Torres Costa</div>
-        </div>
-        <div style="background:var(--bg);border-radius:12px;padding:14px 16px;border:1px solid var(--br);">
-          <div style="font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--t3);margin-bottom:4px;" data-pt="Data de Depósito" data-en="Filing Date">Data de Depósito</div>
-          <div style="font-size:.9rem;font-weight:600;color:var(--t1);">19/03/2025</div>
-        </div>
-      </div>
-    </div>
-
-    <!-- SITUAÇÃO ATUAL -->
-    <div class="card r" style="margin-bottom:20px;border-left:4px solid #ff9500;">
-      <div style="font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#ff9500;margin-bottom:8px;" data-pt="Situação atual" data-en="Current Status">Situação atual</div>
-      <p style="font-size:.92rem;font-weight:600;color:var(--t1);margin-bottom:6px;" data-pt="Aguardando apresentação e exame de recurso contra o indeferimento" data-en="Awaiting filing and review of an appeal against the rejection">Aguardando apresentação e exame de recurso contra o indeferimento</p>
-      <p style="font-size:.82rem;color:var(--t2);margin-bottom:0;" data-pt="O pedido foi indeferido em 01/09/2026 (RPI 2904) por colidir com marcas de terceiros já registradas contendo as letras “LT” — processo 916787508 (“LT Soluções”) e a anterioridade 501795475 (“Lt”). Um recurso administrativo será apresentado contra a decisão." data-en="The application was rejected on 09/01/2026 (RPI 2904) for colliding with third-party marks already registered containing the letters “LT” — case 916787508 (“LT Soluções”) and prior mark 501795475 (“Lt”). An administrative appeal will be filed against the decision.">O pedido foi indeferido em 01/09/2026 (RPI 2904) por colidir com marcas de terceiros já registradas contendo as letras “LT” — processo 916787508 (“LT Soluções”) e a anterioridade 501795475 (“Lt”). Um recurso administrativo será apresentado contra a decisão.</p>
-    </div>
-
-    <!-- LINHA DO TEMPO -->
-    <div class="r" style="margin-bottom:28px;">
-      <div style="font-size:.76rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--t3);margin-bottom:16px;" data-pt="Linha do tempo do processo" data-en="Process Timeline">Linha do tempo do processo</div>
-
-      <!-- Passo 1 -->
-      <div style="display:flex;gap:16px;margin-bottom:0;">
-        <div style="display:flex;flex-direction:column;align-items:center;flex-shrink:0;">
-          <div style="width:36px;height:36px;border-radius:50%;background:#34c759;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-          </div>
-          <div style="width:2px;flex:1;background:var(--br);margin:4px 0;min-height:32px;"></div>
-        </div>
-        <div style="padding-bottom:24px;">
-          <div style="font-size:.76rem;color:var(--t3);margin-bottom:2px;">19/03/2025 · RPI 2831 (08/04/2025)</div>
-          <div style="font-size:.88rem;font-weight:700;color:var(--t1);margin-bottom:4px;" data-pt="Pedido depositado e exame formal concluído" data-en="Application filed and formal examination completed">Pedido depositado e exame formal concluído</div>
-          <div style="font-size:.82rem;color:var(--t2);" data-pt="Publicação para oposição — prazo aberto ao público para contestar o registro." data-en="Published for opposition — public period opened for contestation.">Publicação para oposição — prazo aberto ao público para contestar o registro.</div>
-        </div>
-      </div>
-
-      <!-- Passo 2 -->
-      <div style="display:flex;gap:16px;margin-bottom:0;">
-        <div style="display:flex;flex-direction:column;align-items:center;flex-shrink:0;">
-          <div style="width:36px;height:36px;border-radius:50%;background:#34c759;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-          </div>
-          <div style="width:2px;flex:1;background:var(--br);margin:4px 0;min-height:32px;"></div>
-        </div>
-        <div style="padding-bottom:24px;">
-          <div style="font-size:.76rem;color:var(--t3);margin-bottom:2px;">16/04/2025 · RPI 2846 (22/07/2025)</div>
-          <div style="font-size:.88rem;font-weight:700;color:var(--t1);margin-bottom:4px;" data-pt="Petição de correção — indeferida (já corrigido de ofício)" data-en="Correction petition — denied (already corrected ex officio)">Petição de correção — indeferida (já corrigido de ofício)</div>
-          <div style="font-size:.82rem;color:var(--t2);" data-pt="O elemento nominativo já havia sido ajustado automaticamente pelo INPI conforme a imagem da marca. A correção manual não foi necessária." data-en="The nominative element had already been automatically adjusted by INPI according to the brand image. Manual correction was unnecessary.">O elemento nominativo já havia sido ajustado automaticamente pelo INPI conforme a imagem da marca. A correção manual não foi necessária.</div>
-        </div>
-      </div>
-
-      <!-- Passo 3 -->
-      <div style="display:flex;gap:16px;margin-bottom:0;">
-        <div style="display:flex;flex-direction:column;align-items:center;flex-shrink:0;">
-          <div style="width:36px;height:36px;border-radius:50%;background:#34c759;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-          </div>
-          <div style="width:2px;flex:1;background:var(--br);margin:4px 0;min-height:32px;"></div>
-        </div>
-        <div style="padding-bottom:24px;">
-          <div style="font-size:.76rem;color:var(--t3);margin-bottom:2px;">06/08/2025 · RPI 2857 (07/10/2025) → RPI 2875 (10/02/2026)</div>
-          <div style="font-size:.88rem;font-weight:700;color:var(--t1);margin-bottom:4px;" data-pt="Transferência de titularidade concluída" data-en="Ownership transfer completed">Transferência de titularidade concluída</div>
-          <div style="font-size:.82rem;color:var(--t2);" data-pt="A titularidade foi transferida formalmente para Lucas Torres Costa. Exigência do INPI cumprida: a petição foi refeita pela parte cessionária conforme Manual de Marcas." data-en="Ownership was formally transferred to Lucas Torres Costa. INPI requirement fulfilled: petition was resubmitted by the assignee party per the Trademark Manual.">A titularidade foi transferida formalmente para Lucas Torres Costa. Exigência do INPI cumprida: a petição foi refeita pela parte cessionária conforme Manual de Marcas.</div>
-        </div>
-      </div>
-
-      <!-- Passo 4 -->
-      <div style="display:flex;gap:16px;margin-bottom:0;">
-        <div style="display:flex;flex-direction:column;align-items:center;flex-shrink:0;">
-          <div style="width:36px;height:36px;border-radius:50%;background:#ff9500;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-          </div>
-          <div style="width:2px;flex:1;background:var(--br);margin:4px 0;min-height:32px;"></div>
-        </div>
-        <div style="padding-bottom:24px;">
-          <div style="font-size:.76rem;color:var(--t3);margin-bottom:2px;">01/09/2026 · RPI 2904</div>
-          <div style="font-size:.88rem;font-weight:700;color:var(--t1);margin-bottom:4px;" data-pt="Indeferimento do pedido" data-en="Application rejected">Indeferimento do pedido</div>
-          <div style="font-size:.82rem;color:var(--t2);" data-pt="O INPI considerou a marca colidente com registros de terceiros — processo 916787508 (“LT Soluções”) e a anterioridade 501795475 (“Lt”) — com base no inciso XIX do art. 124 da Lei da Propriedade Industrial (LPI), que veda a reprodução ou imitação de marca alheia já registrada." data-en="INPI considered the mark to collide with third-party registrations — case 916787508 (“LT Soluções”) and prior mark 501795475 (“Lt”) — based on item XIX of art. 124 of Brazil's Industrial Property Law (LPI), which bars reproducing or imitating another party's already-registered mark.">O INPI considerou a marca colidente com registros de terceiros — processo 916787508 (“LT Soluções”) e a anterioridade 501795475 (“Lt”) — com base no inciso XIX do art. 124 da Lei da Propriedade Industrial (LPI), que veda a reprodução ou imitação de marca alheia já registrada.</div>
-        </div>
-      </div>
-
-      <!-- Passo 5 — ATUAL -->
-      <div style="display:flex;gap:16px;margin-bottom:0;">
-        <div style="display:flex;flex-direction:column;align-items:center;flex-shrink:0;">
-          <div style="width:36px;height:36px;border-radius:50%;background:var(--ac);display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 0 0 4px rgba(0,113,227,.18);">
-            <span style="color:#fff;font-size:.8rem;font-weight:700;">→</span>
-          </div>
-          <div style="width:2px;flex:1;background:var(--br);margin:4px 0;min-height:32px;opacity:.4;"></div>
-        </div>
-        <div style="padding-bottom:24px;">
-          <div style="font-size:.76rem;color:var(--ac);font-weight:600;margin-bottom:2px;" data-pt="AGORA · Dados atualizados até 22/09/2026" data-en="NOW · Data updated through 22/09/2026">AGORA · Dados atualizados até 22/09/2026</div>
-          <div style="font-size:.88rem;font-weight:700;color:var(--t1);margin-bottom:4px;" data-pt="Recurso contra o indeferimento" data-en="Appeal against the rejection">Recurso contra o indeferimento</div>
-          <div style="font-size:.82rem;color:var(--t2);" data-pt="Ainda dentro do prazo, um recurso administrativo será protocolado contra a decisão de indeferimento. Enquanto o recurso não é julgado, o processo permanece nesta fase." data-en="Still within the legal deadline, an administrative appeal will be filed against the rejection decision. While the appeal is pending review, the process remains in this stage.">Ainda dentro do prazo, um recurso administrativo será protocolado contra a decisão de indeferimento. Enquanto o recurso não é julgado, o processo permanece nesta fase.</div>
-        </div>
-      </div>
-
-      <!-- Passo 6 — FUTURO -->
-      <div style="display:flex;gap:16px;">
-        <div style="display:flex;flex-direction:column;align-items:center;flex-shrink:0;">
-          <div style="width:36px;height:36px;border-radius:50%;background:var(--sf2);border:2px dashed var(--br);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--t3)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-          </div>
-        </div>
-        <div>
-          <div style="font-size:.76rem;color:var(--t3);margin-bottom:2px;" data-pt="Em breve" data-en="Coming Soon">Em breve</div>
-          <div style="font-size:.88rem;font-weight:700;color:var(--t3);margin-bottom:4px;" data-pt="Resultado do recurso" data-en="Appeal outcome">Resultado do recurso</div>
-          <div style="font-size:.82rem;color:var(--t3);" data-pt="Se o recurso for aceito, o pedido volta a seguir para exame de mérito e, eventualmente, concessão do registro (10 anos de proteção, renovável). Se o indeferimento for mantido, o processo é encerrado para esse pedido específico." data-en="If the appeal is granted, the application goes back to merit review and, eventually, registration (10 years of protection, renewable). If the rejection is upheld, the process ends for this specific application.">Se o recurso for aceito, o pedido volta a seguir para exame de mérito e, eventualmente, concessão do registro (10 anos de proteção, renovável). Se o indeferimento for mantido, o processo é encerrado para esse pedido específico.</div>
-        </div>
-      </div>
-    </div>
-
-    <!-- CLASSIFICAÇÃO -->
-    <div class="r" style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:28px;">
-      <div class="card">
-        <div style="font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ac);margin-bottom:8px;" data-pt="Classe de Produtos/Serviços" data-en="Goods/Services Class">Classe de Produtos/Serviços</div>
-        <div style="font-size:.88rem;font-weight:700;color:var(--t1);margin-bottom:4px;">NCL(12) 42</div>
-        <div style="font-size:.82rem;color:var(--t2);" data-pt="Análise de suporte e sistema — serviço de informática" data-en="Support and system analysis — IT service">Análise de suporte e sistema — serviço de informática</div>
-      </div>
-      <div class="card">
-        <div style="font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ac);margin-bottom:8px;" data-pt="Natureza" data-en="Nature">Natureza</div>
-        <div style="font-size:.88rem;font-weight:700;color:var(--t1);margin-bottom:4px;" data-pt="Produtos e/ou Serviço" data-en="Products and/or Service">Produtos e/ou Serviço</div>
-        <div style="font-size:.82rem;color:var(--t2);" data-pt="Marca mista (texto + elemento gráfico)" data-en="Mixed mark (text + graphic element)">Marca mista (texto + elemento gráfico)</div>
-      </div>
-    </div>
-
-    <!-- SOBRE O PRAZO -->
-    <div class="r" style="background:var(--sf);border:1px solid var(--br);border-radius:16px;padding:20px 22px;margin-bottom:20px;">
-      <div style="font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--t3);margin-bottom:8px;" data-pt="Sobre o prazo" data-en="About the timeline">Sobre o prazo</div>
-      <p style="font-size:.88rem;color:var(--t2);line-height:1.75;margin:0;" data-pt="O INPI não divulga um prazo médio oficial para o julgamento de recursos administrativos, e o tempo pode variar bastante caso a caso. Assim que houver uma decisão sobre o recurso, esta página será atualizada." data-en="INPI does not publish an official average time for reviewing administrative appeals, and it can vary a lot case by case. This page will be updated as soon as there's a decision on the appeal.">O INPI não divulga um prazo médio oficial para o julgamento de recursos administrativos, e o tempo pode variar bastante caso a caso. Assim que houver uma decisão sobre o recurso, esta página será atualizada.</p>
-    </div>
-
-    <!-- COMO CONSULTAR -->
-    <div class="r" style="background:var(--sf);border:1px solid var(--br);border-radius:16px;padding:20px 22px;">
-      <div style="font-size:.82rem;font-weight:700;color:var(--t1);margin-bottom:10px;" data-pt="Como consultar o processo no INPI" data-en="How to check the process at INPI">Como consultar o processo no INPI</div>
-      <div style="display:flex;flex-direction:column;gap:8px;">
-        <div style="display:flex;gap:10px;align-items:flex-start;">
-          <span style="background:var(--ac);color:#fff;border-radius:50%;width:20px;height:20px;display:flex;align-items:center;justify-content:center;font-size:.7rem;font-weight:700;flex-shrink:0;margin-top:1px;">1</span>
-          <span style="font-size:.82rem;color:var(--t2);" data-pt="Acesse <strong style='color:var(--t1)'>busca.inpi.gov.br</strong>" data-en="Go to <strong style='color:var(--t1)'>busca.inpi.gov.br</strong>">Acesse <strong style="color:var(--t1)">busca.inpi.gov.br</strong></span>
-        </div>
-        <div style="display:flex;gap:10px;align-items:flex-start;">
-          <span style="background:var(--ac);color:#fff;border-radius:50%;width:20px;height:20px;display:flex;align-items:center;justify-content:center;font-size:.7rem;font-weight:700;flex-shrink:0;margin-top:1px;">2</span>
-          <span style="font-size:.82rem;color:var(--t2);" data-pt="Clique em <strong style='color:var(--t1)'>Consultar por: Marca</strong>" data-en="Click <strong style='color:var(--t1)'>Search by: Brand</strong>">Clique em <strong style="color:var(--t1)">Consultar por: Marca</strong></span>
-        </div>
-        <div style="display:flex;gap:10px;align-items:flex-start;">
-          <span style="background:var(--ac);color:#fff;border-radius:50%;width:20px;height:20px;display:flex;align-items:center;justify-content:center;font-size:.7rem;font-weight:700;flex-shrink:0;margin-top:1px;">3</span>
-          <span style="font-size:.82rem;color:var(--t2);" data-pt="Digite <strong style='color:var(--t1)'>LT</strong> ou <strong style='color:var(--t1)'>Lucas Torres Costa</strong> e pesquise" data-en="Type <strong style='color:var(--t1)'>LT</strong> or <strong style='color:var(--t1)'>Lucas Torres Costa</strong> and search">Digite <strong style="color:var(--t1)">LT</strong> ou <strong style="color:var(--t1)">Lucas Torres Costa</strong> e pesquise</span>
-        </div>
-        <div style="display:flex;gap:10px;align-items:flex-start;">
-          <span style="background:var(--ac);color:#fff;border-radius:50%;width:20px;height:20px;display:flex;align-items:center;justify-content:center;font-size:.7rem;font-weight:700;flex-shrink:0;margin-top:1px;">4</span>
-          <span style="font-size:.82rem;color:var(--t2);" data-pt="Clique no processo <strong style='color:var(--t1)'>938413562</strong> para ver todos os detalhes" data-en="Click process <strong style='color:var(--t1)'>938413562</strong> to see full details">Clique no processo <strong style="color:var(--t1)">938413562</strong> para ver todos os detalhes</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- ATUALIZAÇÃO -->
-    <p style="text-align:center;font-size:.76rem;color:var(--t3);margin-top:18px;" data-pt="Dados atualizados com base na última publicação — RPI 2904 (terça-feira, 01/09/2026)." data-en="Data updated based on the latest publication — RPI 2904 (Tuesday, 09/01/2026).">Dados atualizados com base na última publicação — RPI 2904 (terça-feira, 01/09/2026).</p>
-  </div>
-</div>
+<!-- REMOVIDO: página/aba de registro de marca retirada a pedido; links, busca, títulos e sitemap também removidos. -->
 
 
 <footer id="footer-sitemap">
@@ -3787,10 +3635,6 @@ a:focus-visible,
           <!-- Instagram -->
           <a href="https://instagram.com/lucast.tech" target="_blank" class="fsoc" title="Instagram" rel="noopener noreferrer">
             <img src="https://i.ibb.co/wh4Fz70Y/images-13.jpg" alt="Ícone do Instagram" style="width:22px;height:22px;object-fit:contain;border-radius:4px;"/>
-          </a>
-          <!-- TikTok -->
-          <a href="https://www.tiktok.com/@lucast.tech" target="_blank" class="fsoc" title="TikTok" rel="noopener noreferrer">
-            <img src="https://i.ibb.co/nqsgxHDq/images-7.png" alt="TikTok" style="width:22px;height:22px;object-fit:contain;"/>
           </a>
           <!-- YouTube -->
           <a href="https://youtube.com/@lucas_torres_tecnologia" target="_blank" class="fsoc" title="YouTube" rel="noopener noreferrer">
@@ -3840,14 +3684,13 @@ a:focus-visible,
           <li><a href="/convide" onclick="show('convide');return false;" class="nav-btn" data-pt="Convide para sua Escola" data-en="Invite to Your School">Convide para sua Escola</a></li>
           <li><a href="/privacidade" onclick="show('privacidade');return false;" class="nav-btn" data-pt="Política de Privacidade" data-en="Privacy Policy">Política de Privacidade</a></li>
           <li><a href="/termos" onclick="show('termos');return false;" class="nav-btn" data-pt="Termos de Uso" data-en="Terms of Use">Termos de Uso</a></li>
-          <li><a href="/inpi" onclick="show('inpi');return false;" class="nav-btn" data-pt="Registro INPI" data-en="INPI Trademark">Registro INPI</a></li>
 
           <li><a href="/sobreosite" onclick="show('sobreosite');return false;" class="nav-btn" data-pt="Sobre o Site" data-en="About This Site">Sobre o Site</a></li>
         </ul>
       </div>
     </div>
     <div class="fbot">
-      <p class="fcopy" data-pt="© 2026 Lucas Torres Tecnologia · Vitória, ES, Brasil · Marca em registro no INPI" data-en="© 2026 Lucas Torres Technology · Vitória, ES, Brazil · Brand registration pending at INPI">© 2026 Lucas Torres Tecnologia · Vitória, ES, Brasil · Marca em registro no INPI</p>
+      <p class="fcopy" data-pt="© 2026 Lucas Torres Tecnologia · Vitória, ES, Brasil" data-en="© 2026 Lucas Torres Technology · Vitória, ES, Brazil">© 2026 Lucas Torres Tecnologia · Vitória, ES, Brasil</p>
       <span class="fcopy" style="display:flex;align-items:center;gap:5px;">
         <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity:.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
         <span id="visitCountFooter" style="opacity:.6;">…</span>
@@ -3861,7 +3704,7 @@ a:focus-visible,
 
 
 <script>
-const PG={home:'pg-home',cinema:'pg-cinema',sobrenos:'pg-sobrenos',sobre:'pg-sobre',apps:'pg-apps',servicos:'pg-servicos',noticias:'pg-noticias',cert:'pg-cert',livro:'pg-livro',contrib:'pg-contrib',proximos:'pg-proximos',arquivados:'pg-arquivados',erro:'pg-erro',contato:'pg-contato',parceiros:'pg-parceiros',ccaa:'pg-ccaa',convide:'pg-convide',baixavisao:'pg-baixavisao',impacto:'pg-baixavisao',privacidade:'pg-privacidade',termos:'pg-termos',mapa:'pg-mapa',faca:'pg-faca',inpi:'pg-inpi',escolar:'pg-escolar',infancia:'pg-infancia',quiz:'pg-quiz',sobreosite:'pg-sobreosite',faq:'pg-faq'};
+const PG={home:'pg-home',cinema:'pg-cinema',sobrenos:'pg-sobrenos',sobre:'pg-sobre',apps:'pg-apps',servicos:'pg-servicos',noticias:'pg-noticias',cert:'pg-cert',livro:'pg-livro',contrib:'pg-contrib',proximos:'pg-proximos',arquivados:'pg-arquivados',erro:'pg-erro',contato:'pg-contato',parceiros:'pg-parceiros',ccaa:'pg-ccaa',convide:'pg-convide',baixavisao:'pg-baixavisao',impacto:'pg-baixavisao',privacidade:'pg-privacidade',termos:'pg-termos',mapa:'pg-mapa',faca:'pg-faca',escolar:'pg-escolar',infancia:'pg-infancia',quiz:'pg-quiz',sobreosite:'pg-sobreosite',faq:'pg-faq'};
 const NI={home:'ni-home',cinema:'ni-cinema',sobrenos:'ni-sobrenos',sobre:'ni-sobre',apps:'ni-apps',servicos:'ni-servicos',noticias:'ni-noticias',cert:'ni-cert',livro:'ni-livro',contato:'ni-contato',parceiros:'ni-parceiros',mapa:'ni-mapa'};
 // Mark all inactive pages as hidden from assistive technology on load
 (function(){const seen=new Set();Object.values(PG).forEach(p=>{if(!seen.has(p)){seen.add(p);const el=document.getElementById(p);if(el&&!el.classList.contains('active')){el.setAttribute('aria-hidden','true');el.setAttribute('inert','');}}});})();
@@ -3870,7 +3713,7 @@ const SEARCH_DATA=[
   {id:'home',t:'Início',d:'Página inicial'},
   {id:'cinema',t:'Cinema',d:'14 anos em 14 minutos — curta-metragem documental'},
   {id:'sobrenos',t:'Sobre nós',d:'A empresa Lucas Torres Tecnologia'},
-  {id:'sobre',t:'Sobre Lucas Torres',d:'Desenvolvedor, escritor, fundador, cineasta'},
+  {id:'sobre',t:'Sobre Lucas Torres',d:'Estudante de desenvolvimento, escritor, fundador, cineasta'},
   {id:'apps',t:'Aplicativos',d:'GeraQR, Calculadora DV, Jogo da Veia'},
   {id:'servicos',t:'Serviços',d:'Criação de sites'},
   {id:'noticias',t:'Notícias',d:'Calculadora DV na mídia — +15 matérias'},
@@ -3889,11 +3732,10 @@ const SEARCH_DATA=[
   {id:'impacto',t:'Calculadora de Impacto',d:'Quantas pessoas a Calculadora DV pode alcançar no Brasil'},
   {id:'privacidade',t:'Política de Privacidade',d:'LGPD · cookies · seus direitos'},
   {id:'termos',t:'Termos de Uso',d:'Propriedade intelectual · uso permitido · legislação'},
-  {id:'mapa',t:'Nosso Alcance',d:'Brasil e EUA — estados alcançados · APH Kentucky'},
+  {id:'mapa',t:'Nosso Alcance',d:'Brasil — estados alcançados'},
   {id:'quiz',t:'Quiz LTT',d:'Teste seus conhecimentos sobre a Lucas Torres Tecnologia'},
 
   {id:'faq',t:'Perguntas Frequentes',d:'iPhone, APK, Braille, preço de site, contato — dúvidas mais comuns'},
-  {id:'inpi',t:'Registro INPI',d:'Processo 938413562 · Marca LT · Acompanhe o registro da marca'},
   {id:'escolar',t:'Projetos Escolares',d:'Sem Voz Não — RAP escolar no Spotify e YouTube'},
   {id:'infancia',t:'Sites da Infância',d:'Primeiros sites criados por Lucas Torres na infância — o início de tudo'},
   {id:'sobreosite',t:'Sobre o Site',d:'Bastidores — tecnologias, processo de desenvolvimento, glossário técnico e aprendizados'},
@@ -3920,7 +3762,6 @@ const PAGE_TITLES={
   convide:   'Convide Lucas · Lucas Torres Tecnologia',
   baixavisao:'Experimente Baixa Visão · Lucas Torres Tecnologia',
   mapa:      'Nosso Alcance · Lucas Torres Tecnologia',
-  inpi:      'Registro INPI · Lucas Torres Tecnologia',
   infancia:  'Sites da Infância · Lucas Torres Tecnologia',
   privacidade:'Política de Privacidade · Lucas Torres Tecnologia',
   termos:    'Termos de Uso · Lucas Torres Tecnologia',
@@ -3949,7 +3790,6 @@ const PAGE_TITLES_EN={
   convide:   'Invite Lucas · Lucas Torres Technology',
   baixavisao:'Experience Low Vision · Lucas Torres Technology',
   mapa:      'Our Reach · Lucas Torres Technology',
-  inpi:      'INPI Trademark · Lucas Torres Technology',
   infancia:  'Childhood Sites · Lucas Torres Technology',
   privacidade:'Privacy Policy · Lucas Torres Technology',
   termos:    'Terms of Use · Lucas Torres Technology',
@@ -4272,13 +4112,18 @@ function updateCopyrightYear(){
     const brYear = new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',year:'numeric'}).format(new Date());
     const el = document.querySelector('.fcopy');
     if(!el) return;
-    const pt = `© ${brYear} Lucas Torres Tecnologia · Vitória, ES, Brasil · Marca em registro no INPI`;
-    const en = `© ${brYear} Lucas Torres Technology · Vitória, ES, Brazil · Brand registration pending at INPI`;
+    const pt = `© ${brYear} Lucas Torres Tecnologia · Vitória, ES, Brasil`;
+    const en = `© ${brYear} Lucas Torres Technology · Vitória, ES, Brazil`;
     el.setAttribute('data-pt', pt);
     el.setAttribute('data-en', en);
-    el.innerHTML = pt;
+    /* FIX: antes escrevia sempre o texto em português; se a página estivesse em inglês na hora da
+       atualização, o rodapé voltava para PT. Agora respeita o idioma atual. */
+    el.innerHTML = (typeof curLang !== 'undefined' && curLang === 'en') ? en : pt;
   }catch(_){}
 }
+/* FIX: o ano só era calculado ao abrir a página. Agora confere a cada minuto (horário de Brasília),
+   então vira sozinho à meia-noite de 1º de janeiro mesmo com o site aberto. */
+setInterval(updateCopyrightYear, 60000);
 if(document.readyState==='loading'){
   document.addEventListener('DOMContentLoaded',()=>{
     updateCopyrightYear();
@@ -4878,7 +4723,6 @@ const QUIZ_DATA = [
   {q:'Qual instituição federal reconheceu a Calculadora DV?',o:['MEC','INEP','IBC','ANATEL'],a:2,exp:'O IBC — Instituto Benjamin Constant — é referência federal em deficiência visual e reconheceu o app.'},
   {q:'Quantas horas de cursos Lucas já concluiu?',o:['+200 horas','+350 horas','+539 horas','+800 horas'],a:2,exp:'Lucas tem +539 horas de cursos em Cisco, FIAP, IFES, SENAI e Alura.'},
   {q:'Qual é o nome do curta-metragem documental criado por Lucas em 2026?',o:['10 anos de código','14 anos em 14 minutos','A Trajetória','Vitória Digital'],a:1,exp:'"14 anos em 14 minutos" é o curta documental autoral de 14 minutos lançado em 2026.'},
-  {q:'Em qual país Lucas tem conexão internacional com uma organização chamada APH?',o:['Reino Unido','Canadá','Austrália','EUA'],a:3,exp:'A APH — American Printing House — fica em Kentucky, Estados Unidos.'},
   {q:'Com qual condição de visão Lucas Torres Costa nasceu?',o:['Cegueira total','Baixa visão','Daltonismo','Visão dupla'],a:1,exp:'Lucas nasceu com baixa visão, o que influencia diretamente seus projetos de acessibilidade.'},
   {q:'Em quantos veículos de imprensa Lucas foi citado?',o:['+5','+10','+15','+25'],a:2,exp:'Lucas foi citado em +15 veículos, incluindo A Gazeta e Folha Vitória.'},
 ];
@@ -4955,7 +4799,7 @@ function quizFinish(){
   res.style.display = 'block';
   const pct = Math.round((quizScore/QUIZ_DATA.length)*100);
   let emoji, title, sub;
-  if(pct === 100){ emoji=''; title='Perfeito! Você é expert em LTT!'; sub='Acertou todas as 10 perguntas. Você conhece a Lucas Torres Tecnologia de cor e salteado!'; }
+  if(pct === 100){ emoji=''; title='Perfeito! Você é expert em LTT!'; sub='Acertou todas as perguntas. Você conhece a Lucas Torres Tecnologia de cor e salteado!'; }
   else if(pct >= 70){ emoji=''; title='Muito bem!'; sub=`Você acertou ${quizScore} de ${QUIZ_DATA.length} perguntas (${pct}%). Você conhece bem a LTT!`; }
   else if(pct >= 40){ emoji=''; title='Razoável!'; sub=`Você acertou ${quizScore} de ${QUIZ_DATA.length} perguntas (${pct}%). Explore mais o site e tente novamente!`; }
   else { emoji=''; title='Precisa estudar mais!'; sub=`Você acertou ${quizScore} de ${QUIZ_DATA.length} perguntas (${pct}%). Navegue pelo site e aprenda mais sobre a LTT!`; }
@@ -5184,7 +5028,7 @@ document.addEventListener('keydown', function(e){
       p.addEventListener('mousemove', e => {
         if(!tooltip || !wrap) return;
         tooltip.style.opacity = '1';
-        tooltip.textContent = s.n + (s.ky ? ' APH' : '');
+        tooltip.textContent = s.n;
         const rect = wrap.getBoundingClientRect();
         tooltip.style.left = (e.clientX - rect.left + 12) + 'px';
         tooltip.style.top  = (e.clientY - rect.top  - 28) + 'px';
